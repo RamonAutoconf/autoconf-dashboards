@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Marketing Autoconf — Dashboard</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -47,6 +47,11 @@ td{padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.04)}
 .cr{cursor:pointer}.cr:hover td{background:rgba(255,255,255,.03)}.cv{display:inline-block;width:14px;color:var(--t3)}
 footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;color:var(--t3)}
 @media(max-width:900px){.g2,.g3{grid-template-columns:1fr}.fun{grid-template-columns:repeat(2,1fr)}.hin{padding:0 16px}main{padding:16px}.src{display:none}}
+:root{color-scheme:dark;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+header{top:env(safe-area-inset-top,0px)!important}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:11;background:var(--s)}
+img{max-width:100%}
 </style>
 </head>
 <body>
@@ -59,57 +64,57 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
     <button role="tab" data-id="campanhas">Campanhas</button>
     <button role="tab" data-id="planilha">Planilha</button>
   </nav>
-  <span class="src">Fonte: painel HubSpot [ATF] MARKETING AUTOCONF · 01 a 22/11/2026</span>
+  <span class="src">Fonte: painel HubSpot [ATF] MARKETING AUTOCONF · 01 a 26/11/2026</span>
 </div></header>
 
 <main>
 <!-- ================= GROWTH ================= -->
 <section class="tab" id="growth">
-  <div class="sl">Novembro 2026 · 01 a 22/11 (dias fechados · 23/11 fica para a próxima atualização)</div>
+  <div class="sl">Novembro 2026 · 01 a 26/11 (dias fechados · 27/11 fica para a próxima atualização)</div>
   <div class="kpis">
-    <div class="k"><div class="kl">Leads inbound</div><div class="kv" style="color:var(--blue)">762</div><div class="ks"><span style="color:var(--red)">−3,7%</span> vs 01–22/10 (791)</div></div>
-    <div class="k"><div class="kl">Perdidos MKT</div><div class="kv" style="color:var(--red)">175</div><div class="ks">23,0% dos leads · 01–22/10: 30,8%</div></div>
-    <div class="k"><div class="kl">MQLs · meta 800</div><div class="kv" style="color:var(--amber)">587</div><div class="ks">taxa 77,0% · <span style="color:var(--green)">+7,3%</span> vs 547</div></div>
-    <div class="k"><div class="kl">Reuniões realizadas · meta 300</div><div class="kv" style="color:var(--purple)">155</div><div class="ks"><span style="color:var(--red)">−15,3%</span> vs 01–22/10 (183)</div></div>
-    <div class="k"><div class="kl">Vendas inbound</div><div class="kv" style="color:var(--green)">55</div><div class="ks"><span style="color:var(--green)">+3,8%</span> vs 01–22/10 (53)</div></div>
-    <div class="k"><div class="kl">Vendas totais · meta 100</div><div class="kv" style="color:var(--green)">68</div><div class="ks"><span style="color:var(--red)">−20,9%</span> vs 01–22/10 (86)</div></div>
+    <div class="k"><div class="kl">Leads inbound</div><div class="kv" style="color:var(--blue)">899</div><div class="ks"><span style="color:var(--red)">−2,0%</span> vs 01–26/10 (917)</div></div>
+    <div class="k"><div class="kl">Perdidos MKT</div><div class="kv" style="color:var(--red)">249</div><div class="ks">27,7% dos leads · 01–26/10: 31,2%</div></div>
+    <div class="k"><div class="kl">MQLs · meta 800</div><div class="kv" style="color:var(--amber)">650</div><div class="ks">taxa 72,3% · <span style="color:var(--green)">+3,0%</span> vs 631</div></div>
+    <div class="k"><div class="kl">Reuniões realizadas · meta 300</div><div class="kv" style="color:var(--purple)">195</div><div class="ks"><span style="color:var(--red)">−3,5%</span> vs 01–26/10 (202)</div></div>
+    <div class="k"><div class="kl">Vendas inbound</div><div class="kv" style="color:var(--green)">66</div><div class="ks"><span style="color:var(--green)">+11,9%</span> vs 01–26/10 (59)</div></div>
+    <div class="k"><div class="kl">Vendas totais · meta 100</div><div class="kv" style="color:var(--green)">81</div><div class="ks"><span style="color:var(--red)">−14,7%</span> vs 01–26/10 (95)</div></div>
   </div>
 
   <div class="card">
-    <div class="ct">Leitura do mês</div><div class="cs">Novembro 01–22/11 × outubro 01–22/10 (mesmo período) · projeção linear para o mês fechado</div>
-    <div class="ins ig"><b>MQL no ritmo da meta.</b> A projeção linear fecha o mês com cerca de 800 MQLs (100% de 800). Os leads estão 4% abaixo de outubro (762 contra 791), mas os perdidos MKT caíram de 31% para 23% dos leads.</div>
-    <div class="ins ir"><b>Reuniões é a meta mais distante.</b> A projeção fecha com cerca de 211 reuniões (70% de 300). No mesmo período de outubro foram 183; agora são 155 (<span style="color:var(--red)">−15,3%</span>).</div>
-    <div class="ins ir"><b>A agenda segue como gargalo.</b> MQL → reunião está em 26,4%, contra 33,5% em 01–22/10. Há 565 leads em aberto no pipeline, 92 deles parados no 5º dia.</div>
-    <div class="ins ig"><b>O fechamento continua melhor.</b> Reunião → venda inbound está em 35,5%, contra 29,0% no mesmo período de outubro. O inbound tem 55 vendas contra 53.</div>
-    <div class="ins iw"><b>Vendas paradas desde sexta.</b> Não entrou nenhuma venda ganha entre 21 e 22/11 (fim de semana). A projeção de vendas totais está em 93 (93% de 100).</div>
-    <div class="ins ir"><b>Receita caiu mais que as vendas.</b> O MRR das vendas totais cai 32% (R$ 50,2 mil contra R$ 73,5 mil) e o setup cai 85%. Vendas de fora do inbound: 13 contra 33, com 8 sem pipeline de origem.</div>
+    <div class="ct">Leitura do mês</div><div class="cs">Novembro 01–26/11 × outubro 01–26/10 (mesmo período) · projeção linear para o mês fechado</div>
+    <div class="ins iw"><b>MQL ficou um pouco abaixo do ritmo da meta.</b> A projeção linear fecha o mês com cerca de 750 MQLs (94% de 800); na segunda a projeção era 800. Os perdidos MKT subiram de 175 para 249 em quatro dias (28% dos leads), com a fila sendo qualificada e descartada. Ainda assim, os MQLs estão <span style="color:var(--green)">+3,0%</span> em relação a outubro.</div>
+    <div class="ins ir"><b>Reuniões é a meta mais distante.</b> A projeção fecha com cerca de 225 reuniões (75% de 300). No mesmo período de outubro foram 202; agora são 195 (<span style="color:var(--red)">−3,5%</span>).</div>
+    <div class="ins ir"><b>A agenda segue como gargalo.</b> MQL → reunião está em 30,0%, contra 32,0% em 01–26/10. Há 447 leads em aberto no pipeline (eram 565 na segunda), 101 deles no 5º dia.</div>
+    <div class="ins ig"><b>O fechamento continua melhor.</b> Reunião → venda inbound está em 33,8%, contra 29,2% no mesmo período de outubro. O inbound tem 66 vendas contra 59.</div>
+    <div class="ins ig"><b>A semana teve 13 vendas.</b> Entre 23 e 26/11 entraram 13 vendas ganhas, 11 delas do inbound. A projeção de vendas totais está em 93 (93% de 100).</div>
+    <div class="ins ir"><b>Receita caiu mais que as vendas.</b> O MRR das vendas totais cai 25% (R$ 60,9 mil contra R$ 81,4 mil) e o setup cai 78%. Vendas de fora do inbound: 15 contra 36.</div>
   </div>
 
   <div class="g3">
     <div class="card">
       <div class="ct">Metas de novembro</div><div class="cs">Valores atuais × metas fixas</div>
-      <div class="bar"><div class="br"><span>MQLs</span><span>587 / 800 · <b style="color:var(--amber)">73%</b></span></div><div class="bb"><div class="bf" style="width:73%;background:var(--amber)"></div></div></div>
-      <div class="bar"><div class="br"><span>Reuniões realizadas</span><span>155 / 300 · <b style="color:var(--purple)">52%</b></span></div><div class="bb"><div class="bf" style="width:52%;background:var(--purple)"></div></div></div>
-      <div class="bar"><div class="br"><span>Vendas totais</span><span>68 / 100 · <b style="color:var(--green)">68%</b></span></div><div class="bb"><div class="bf" style="width:68%;background:var(--green)"></div></div></div>
-      <div class="note">Mês decorrido: 22 de 30 dias (73%).</div>
+      <div class="bar"><div class="br"><span>MQLs</span><span>650 / 800 · <b style="color:var(--amber)">81%</b></span></div><div class="bb"><div class="bf" style="width:81%;background:var(--amber)"></div></div></div>
+      <div class="bar"><div class="br"><span>Reuniões realizadas</span><span>195 / 300 · <b style="color:var(--purple)">65%</b></span></div><div class="bb"><div class="bf" style="width:65%;background:var(--purple)"></div></div></div>
+      <div class="bar"><div class="br"><span>Vendas totais</span><span>81 / 100 · <b style="color:var(--green)">81%</b></span></div><div class="bb"><div class="bf" style="width:81%;background:var(--green)"></div></div></div>
+      <div class="note">Mês decorrido: 26 de 30 dias (87%).</div>
     </div>
     <div class="card">
       <div class="ct">Conversão do funil inbound</div><div class="cs">Calculada a partir dos números do período</div>
       <table>
-        <tr><td>Lead → MQL</td><td class="r"><b>77,0%</b></td><td class="r" style="color:var(--t3)">587 ÷ 762</td></tr>
-        <tr><td>MQL → Reunião realizada</td><td class="r"><b>26,4%</b></td><td class="r" style="color:var(--t3)">155 ÷ 587</td></tr>
-        <tr><td>Reunião → Venda inbound</td><td class="r"><b>35,5%</b></td><td class="r" style="color:var(--t3)">55 ÷ 155</td></tr>
-        <tr><td>Lead → Venda inbound</td><td class="r"><b>7,2%</b></td><td class="r" style="color:var(--t3)">55 ÷ 762</td></tr>
+        <tr><td>Lead → MQL</td><td class="r"><b>72,3%</b></td><td class="r" style="color:var(--t3)">650 ÷ 899</td></tr>
+        <tr><td>MQL → Reunião realizada</td><td class="r"><b>30,0%</b></td><td class="r" style="color:var(--t3)">195 ÷ 650</td></tr>
+        <tr><td>Reunião → Venda inbound</td><td class="r"><b>33,8%</b></td><td class="r" style="color:var(--t3)">66 ÷ 195</td></tr>
+        <tr><td>Lead → Venda inbound</td><td class="r"><b>7,3%</b></td><td class="r" style="color:var(--t3)">66 ÷ 899</td></tr>
       </table>
     </div>
     <div class="card">
-      <div class="ct">Receita vendida no mês</div><div class="cs">Vendas totais · 01–22/11</div>
+      <div class="ct">Receita vendida no mês</div><div class="cs">Vendas totais · 01–26/11</div>
       <table>
-        <tr><td>Negócios ganhos</td><td class="r"><b>68</b></td></tr>
-        <tr><td>MRR</td><td class="r"><b style="color:var(--green)">R$ 50.226,67</b></td></tr>
-        <tr><td>Setup</td><td class="r"><b>R$ 2.497,00</b></td></tr>
-        <tr><td>Receita total</td><td class="r"><b style="color:var(--green)">R$ 52.723,67</b></td></tr>
-        <tr><td>MRR inbound (55 vendas)</td><td class="r"><b>R$ 38.391,68</b></td></tr>
+        <tr><td>Negócios ganhos</td><td class="r"><b>81</b></td></tr>
+        <tr><td>MRR</td><td class="r"><b style="color:var(--green)">R$ 60.934,67</b></td></tr>
+        <tr><td>Setup</td><td class="r"><b>R$ 3.741,00</b></td></tr>
+        <tr><td>Receita total</td><td class="r"><b style="color:var(--green)">R$ 64.675,67</b></td></tr>
+        <tr><td>MRR inbound (66 vendas)</td><td class="r"><b>R$ 46.881,68</b></td></tr>
       </table>
     </div>
   </div>
@@ -117,85 +122,85 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
   <div class="card">
     <div class="ct">Novembro × outubro</div><div class="cs">Painel e consulta ao CRM com a mesma regra dos widgets · vendas na base do painel</div>
     <div class="tw"><table>
-      <thead><tr><th>Indicador</th><th class="r">Nov 01–22/11</th><th class="r">Out 01–22/10</th><th class="r">Variação</th><th class="r">Out fechado</th></tr></thead>
-      <tbody><tr><td>Leads</td><td class="r"><b>762</b></td><td class="r">791</td><td class="r"><span style="color:var(--red)">−3,7%</span></td><td class="r" style="color:var(--t3)">1.092</td></tr><tr><td>Perdidos MKT</td><td class="r"><b>175</b></td><td class="r">244</td><td class="r"><span style="color:var(--green)">−28,3%</span></td><td class="r" style="color:var(--t3)">369</td></tr><tr><td>MQLs</td><td class="r"><b>587</b></td><td class="r">547</td><td class="r"><span style="color:var(--green)">+7,3%</span></td><td class="r" style="color:var(--t3)">723</td></tr><tr><td>Reuniões realizadas</td><td class="r"><b>155</b></td><td class="r">183</td><td class="r"><span style="color:var(--red)">−15,3%</span></td><td class="r" style="color:var(--t3)">242</td></tr><tr><td>Vendas inbound</td><td class="r"><b>55</b></td><td class="r">53</td><td class="r"><span style="color:var(--green)">+3,8%</span></td><td class="r" style="color:var(--t3)">78</td></tr><tr><td>Vendas totais</td><td class="r"><b>68</b></td><td class="r">86</td><td class="r"><span style="color:var(--red)">−20,9%</span></td><td class="r" style="color:var(--t3)">119</td></tr><tr><td>MRR das vendas totais</td><td class="r"><b>R$ 50.226,67</b></td><td class="r">R$ 73.491,50</td><td class="r"><span style="color:var(--red)">−31,7%</span></td><td class="r" style="color:var(--t3)">R$ 100.735,50</td></tr><tr><td>Setup das vendas totais</td><td class="r"><b>R$ 2.497,00</b></td><td class="r">R$ 16.877,00</td><td class="r"><span style="color:var(--red)">−85,2%</span></td><td class="r" style="color:var(--t3)">R$ 19.410,00</td></tr><tr><td>Perdidos MKT ÷ leads</td><td class="r"><b>23,0%</b></td><td class="r">30,8%</td><td class="r"><span style="color:var(--green)">−7,9 p.p.</span></td><td class="r" style="color:var(--t3)">33,8%</td></tr><tr><td>MQL → reunião</td><td class="r"><b>26,4%</b></td><td class="r">33,5%</td><td class="r"><span style="color:var(--red)">−7,0 p.p.</span></td><td class="r" style="color:var(--t3)">33,5%</td></tr><tr><td>Reunião → venda inbound</td><td class="r"><b>35,5%</b></td><td class="r">29,0%</td><td class="r"><span style="color:var(--green)">+6,5 p.p.</span></td><td class="r" style="color:var(--t3)">32,2%</td></tr></tbody>
+      <thead><tr><th>Indicador</th><th class="r">Nov 01–26/11</th><th class="r">Out 01–26/10</th><th class="r">Variação</th><th class="r">Out fechado</th></tr></thead>
+      <tbody><tr><td>Leads</td><td class="r"><b>899</b></td><td class="r">917</td><td class="r"><span style="color:var(--red)">−2,0%</span></td><td class="r" style="color:var(--t3)">1.092</td></tr><tr><td>Perdidos MKT</td><td class="r"><b>249</b></td><td class="r">286</td><td class="r"><span style="color:var(--green)">−12,9%</span></td><td class="r" style="color:var(--t3)">369</td></tr><tr><td>MQLs</td><td class="r"><b>650</b></td><td class="r">631</td><td class="r"><span style="color:var(--green)">+3,0%</span></td><td class="r" style="color:var(--t3)">723</td></tr><tr><td>Reuniões realizadas</td><td class="r"><b>195</b></td><td class="r">202</td><td class="r"><span style="color:var(--red)">−3,5%</span></td><td class="r" style="color:var(--t3)">242</td></tr><tr><td>Vendas inbound</td><td class="r"><b>66</b></td><td class="r">59</td><td class="r"><span style="color:var(--green)">+11,9%</span></td><td class="r" style="color:var(--t3)">78</td></tr><tr><td>Vendas totais</td><td class="r"><b>81</b></td><td class="r">95</td><td class="r"><span style="color:var(--red)">−14,7%</span></td><td class="r" style="color:var(--t3)">119</td></tr><tr><td>MRR das vendas totais</td><td class="r"><b>R$ 60.934,67</b></td><td class="r">R$ 81.380,50</td><td class="r"><span style="color:var(--red)">−25,1%</span></td><td class="r" style="color:var(--t3)">R$ 100.735,50</td></tr><tr><td>Setup das vendas totais</td><td class="r"><b>R$ 3.741,00</b></td><td class="r">R$ 17.327,00</td><td class="r"><span style="color:var(--red)">−78,4%</span></td><td class="r" style="color:var(--t3)">R$ 19.410,00</td></tr><tr><td>Perdidos MKT ÷ leads</td><td class="r"><b>27,7%</b></td><td class="r">31,2%</td><td class="r"><span style="color:var(--green)">−3,5 p.p.</span></td><td class="r" style="color:var(--t3)">33,8%</td></tr><tr><td>MQL → reunião</td><td class="r"><b>30,0%</b></td><td class="r">32,0%</td><td class="r"><span style="color:var(--red)">−2,0 p.p.</span></td><td class="r" style="color:var(--t3)">33,5%</td></tr><tr><td>Reunião → venda inbound</td><td class="r"><b>33,8%</b></td><td class="r">29,2%</td><td class="r"><span style="color:var(--green)">+4,6 p.p.</span></td><td class="r" style="color:var(--t3)">32,2%</td></tr></tbody>
     </table></div>
     <div class="note">Perdidos MKT de outubro já têm o mês inteiro para amadurecer; os de novembro não, então essa comparação favorece novembro. Reuniões e vendas do período podem vir de leads de meses anteriores.</div>
   </div>
 
   <div class="card">
-    <div class="ct">Funil pré-vendas — leads que entraram no mês</div><div class="cs">Coorte de leads criados em 01–22/11 (consulta ao CRM, data de criação)</div>
+    <div class="ct">Funil pré-vendas — leads que entraram no mês</div><div class="cs">Coorte de leads criados em 01–26/11 (consulta ao CRM, data de criação)</div>
     <div class="fun">
-      <div class="fs"><div class="v" style="color:var(--blue)">766</div><div class="l">Novo lead</div></div>
-      <div class="fs"><div class="v" style="color:var(--amber)">161</div><div class="l">Agendado</div><div class="r">21,0% dos leads</div></div>
-      <div class="fs"><div class="v" style="color:var(--purple)">138</div><div class="l">Reunião realizada</div><div class="r">85,7% dos agendados</div></div>
-      <div class="fs"><div class="v">155</div><div class="l">Reuniões realizadas no mês</div><div class="r">inclui leads de meses anteriores</div></div>
+      <div class="fs"><div class="v" style="color:var(--blue)">908</div><div class="l">Novo lead</div></div>
+      <div class="fs"><div class="v" style="color:var(--amber)">213</div><div class="l">Agendado</div><div class="r">23,5% dos leads</div></div>
+      <div class="fs"><div class="v" style="color:var(--purple)">176</div><div class="l">Reunião realizada</div><div class="r">82,6% dos agendados</div></div>
+      <div class="fs"><div class="v">195</div><div class="l">Reuniões realizadas no mês</div><div class="r">inclui leads de meses anteriores</div></div>
     </div>
   </div>
 
   <div class="g2">
-    <div class="card"><div class="ct">Leads por dia — novembro</div><div class="cs">[ATF] Leads | Dia a dia · 01 a 22/11</div><div class="ch"><canvas id="cDia"></canvas></div></div>
-    <div class="card"><div class="ct">Leads inbound por trimestre — 2026</div><div class="cs">[ATF] Q1–Q4 | Lead Inbound · ano: 9,36 mil · Q4 = outubro fechado (1.092) + novembro até 22/11 (762)</div><div class="ch"><canvas id="cQ"></canvas></div></div>
+    <div class="card"><div class="ct">Leads por dia — novembro</div><div class="cs">[ATF] Leads | Dia a dia · 01 a 26/11</div><div class="ch"><canvas id="cDia"></canvas></div></div>
+    <div class="card"><div class="ct">Leads inbound por trimestre — 2026</div><div class="cs">[ATF] Q1–Q4 | Lead Inbound · ano: 9,5 mil · Q4 = outubro fechado (1.092) + novembro até 26/11 (899)</div><div class="ch"><canvas id="cQ"></canvas></div></div>
   </div>
 
   <div class="g2">
-    <div class="card"><div class="ct">Leads por canal — evolução mensal</div><div class="cs">Maio a novembro · consulta ao CRM, fonte original do negócio · nov até 22/11</div><div class="ch" style="height:300px"><canvas id="cMesLeads"></canvas></div></div>
-    <div class="card"><div class="ct">Reuniões e vendas por mês — 2026</div><div class="cs">Reuniões realizadas inbound e vendas totais · nov até 22/11</div><div class="ch" style="height:300px"><canvas id="cMesFunil"></canvas></div></div>
+    <div class="card"><div class="ct">Leads por canal — evolução mensal</div><div class="cs">Maio a novembro · consulta ao CRM, fonte original do negócio · nov até 26/11</div><div class="ch" style="height:300px"><canvas id="cMesLeads"></canvas></div></div>
+    <div class="card"><div class="ct">Reuniões e vendas por mês — 2026</div><div class="cs">Reuniões realizadas inbound e vendas totais · nov até 26/11</div><div class="ch" style="height:300px"><canvas id="cMesFunil"></canvas></div></div>
   </div>
 
   <div class="g2">
     <div class="card">
-      <div class="ct">Motivos de perda MKT</div><div class="cs">[ATF] MÊS | MOTIVOS DE PERDA · 175 perdidos</div>
+      <div class="ct">Motivos de perda MKT</div><div class="cs">[ATF] MÊS | MOTIVOS DE PERDA · 249 perdidos</div>
       <div class="ch"><canvas id="cMot"></canvas></div>
     </div>
     <div class="card">
-      <div class="ct">Reuniões realizadas por SDR</div><div class="cs">Realizadas no mês por responsável do negócio · 01 a 22/11 (155 no total, 4 fora do top 5)</div>
+      <div class="ct">Reuniões realizadas por SDR</div><div class="cs">Realizadas no mês por responsável do negócio · 01 a 26/11 (195 no total, 4 fora do top 5)</div>
       <div class="ch"><canvas id="cSdr"></canvas></div>
     </div>
   </div>
 
   <div class="card">
-    <div class="ct">Leads em aberto por etapa e SDR</div><div class="cs">LEADS PARADOS POR ETAPA INBOUND · campo SDR responsável · posição de 23/11 de todos os leads do pipeline (não só de novembro)</div>
+    <div class="ct">Leads em aberto por etapa e SDR</div><div class="cs">LEADS PARADOS POR ETAPA INBOUND · campo SDR responsável · posição de 27/11 de todos os leads do pipeline (não só de novembro)</div>
     <div class="tw"><table>
       <thead><tr><th>SDR</th><th class="r">Novo lead</th><th class="r">1º dia</th><th class="r">2º dia</th><th class="r">3º dia</th><th class="r">4º dia</th><th class="r">5º dia</th><th class="r">Agendado</th><th class="r">Reagend.</th><th class="r">Em aberto</th></tr></thead>
       <tbody id="tPar"></tbody><tfoot id="fPar"></tfoot>
     </table></div>
-    <div class="ins iw"><b>A fila do fim de semana caiu no 1º dia.</b> São 95 leads no 1º dia (eram 38 na sexta): Bruno tem 30, Leonardo Maldaner 26 e Pâmela 19.</div>
-    <div class="ins iw"><b>Bruno concentra a fila.</b> 154 leads em aberto com ele, 49 no 5º dia. Samuel tem 27 no 5º dia.</div>
-    <div class="ins iw"><b>Ainda há agendados no nome de quem saiu do SDR.</b> João Gonçalves tem 98 agendados e Lana Caroline 75. Outros 25 agendados estão sem SDR.</div>
+    <div class="ins ig"><b>A fila andou.</b> Os leads em aberto caíram de 565 para 447 desde segunda; o 1º dia foi de 95 para 20 leads.</div>
+    <div class="ins iw"><b>Bruno concentra o 5º dia.</b> Tem 146 leads em aberto, 69 deles no 5º dia e 24 no 3º dia. Samuel tem 14 no 5º dia e Leonardo Silva 9.</div>
+    <div class="ins iw"><b>Ainda há agendados no nome de quem saiu do SDR.</b> João Gonçalves tem 85 agendados e Lana Caroline 75. Outros 25 agendados estão sem SDR.</div>
   </div>
 </section>
 
 <!-- ================= VENDAS ================= -->
 <section class="tab" id="vendas">
-  <div class="sl">Vendas de novembro 2026 · 01 a 22/11</div>
+  <div class="sl">Vendas de novembro 2026 · 01 a 26/11</div>
   <div class="kpis">
-    <div class="k"><div class="kl">Vendas totais</div><div class="kv" style="color:var(--green)">68</div><div class="ks">R$ 50.226,67 MRR</div></div>
-    <div class="k"><div class="kl">Vendas inbound</div><div class="kv" style="color:var(--green)">55</div><div class="ks">R$ 38.391,68 MRR · 81% das vendas</div></div>
-    <div class="k"><div class="kl">Setup total</div><div class="kv">R$ 2.497</div><div class="ks">todo o setup é do inbound</div></div>
-    <div class="k"><div class="kl">Ticket médio MRR</div><div class="kv">R$ 739</div><div class="ks">inbound: R$ 698</div></div>
-    <div class="k"><div class="kl">Vendas sem pipeline de origem</div><div class="kv" style="color:var(--red)">8</div><div class="ks">R$ 8.140 MRR sem atribuição</div></div>
+    <div class="k"><div class="kl">Vendas totais</div><div class="kv" style="color:var(--green)">81</div><div class="ks">R$ 60.934,67 MRR</div></div>
+    <div class="k"><div class="kl">Vendas inbound</div><div class="kv" style="color:var(--green)">66</div><div class="ks">R$ 46.881,68 MRR · 81% das vendas</div></div>
+    <div class="k"><div class="kl">Setup total</div><div class="kv">R$ 3.741</div><div class="ks">todo o setup é do inbound</div></div>
+    <div class="k"><div class="kl">Ticket médio MRR</div><div class="kv">R$ 752</div><div class="ks">inbound: R$ 710</div></div>
+    <div class="k"><div class="kl">Vendas sem pipeline de origem</div><div class="kv" style="color:var(--green)">1</div><div class="ks">R$ 1.900 MRR · eram 8 na segunda</div></div>
   </div>
 
   <div class="card">
-    <div class="ct">Leitura do mês</div><div class="cs">Novembro 01–22/11 × outubro 01–22/10</div>
-    <div class="ins ig"><b>O inbound segue à frente de outubro.</b> 55 vendas contra 53 no mesmo período, mesmo com 15% menos reuniões.</div>
-    <div class="ins ir"><b>O ticket caiu.</b> O MRR por venda inbound está em R$ 698, contra R$ 853 em 01–22/10 (-18%). Vale checar se o mix de planos mudou para planos de entrada.</div>
-    <div class="ins ir"><b>As vendas de fora do inbound caíram de 33 para 13.</b> Webinar, closers e base não aparecem em novembro, e 8 vendas estão sem pipeline de origem. Parte da queda pode ser atribuição pendente.</div>
-    <div class="ins iw"><b>O setup inbound do HubSpot diminuiu.</b> Em 17/11 eram R$ 2.743 (valor que a planilha ainda mostra); hoje são R$ 2.497. Algum negócio ganho teve o setup editado.</div>
+    <div class="ct">Leitura do mês</div><div class="cs">Novembro 01–26/11 × outubro 01–26/10</div>
+    <div class="ins ig"><b>O inbound segue à frente de outubro.</b> 66 vendas contra 59 no mesmo período, mesmo com 3% menos reuniões.</div>
+    <div class="ins ir"><b>O ticket caiu.</b> O MRR por venda inbound está em R$ 710, contra R$ 826 em 01–26/10 (-14%). Vale checar se o mix de planos mudou para planos de entrada.</div>
+    <div class="ins ir"><b>As vendas de fora do inbound caíram de 36 para 15.</b> Webinar não tem venda em novembro (11 no mesmo período de outubro), e closers e base somam 6, contra 15.</div>
+    <div class="ins ig"><b>A atribuição foi corrigida.</b> As vendas sem pipeline de origem caíram de 8 para 1, e o setup inbound voltou a R$ 2.743, o mesmo valor da planilha.</div>
   </div>
 
   <div class="g2">
     <div class="card">
-      <div class="ct">Vendas por origem — novembro × outubro</div><div class="cs">Nov 01–22/11 (painel) × Out 01–22/10 (consulta ao CRM, mesma regra)</div>
+      <div class="ct">Vendas por origem — novembro × outubro</div><div class="cs">Nov 01–26/11 (painel) × Out 01–26/10 (consulta ao CRM, mesma regra)</div>
       <div class="tw"><table>
         <thead><tr><th>Pipeline de origem</th><th class="r">Nov</th><th class="r">MRR nov</th><th class="r">Out</th><th class="r">MRR out</th></tr></thead>
-        <tbody><tr><td><b>ATF - Inbound</b></td><td class="r"><b>55</b></td><td class="r">R$ 38.391,68</td><td class="r">53</td><td class="r">R$ 45.219,00</td></tr><tr><td>ATF - Webinar</td><td class="r">0</td><td class="r">—</td><td class="r">10</td><td class="r">R$ 6.491,00</td></tr><tr><td>ATF - Vendas (closers e base)</td><td class="r">0</td><td class="r">—</td><td class="r">14</td><td class="r">R$ 13.888,00</td></tr><tr><td>ATF - Listas</td><td class="r">5</td><td class="r">R$ 3.695,00</td><td class="r">7</td><td class="r">R$ 6.344,50</td></tr><tr><td>ATF - Resgate</td><td class="r">0</td><td class="r">—</td><td class="r">1</td><td class="r">R$ 950,00</td></tr><tr><td><span style="color:var(--red)">Sem origem</span></td><td class="r">8</td><td class="r">R$ 8.139,99</td><td class="r">1</td><td class="r">R$ 599,00</td></tr></tbody>
-        <tfoot><tr><td>Total</td><td class="r">68</td><td class="r">R$ 50.226,67</td><td class="r">86</td><td class="r">R$ 73.491,50</td></tr></tfoot>
+        <tbody><tr><td><b>ATF - Inbound</b></td><td class="r"><b>66</b></td><td class="r">R$ 46.881,68</td><td class="r">59</td><td class="r">R$ 48.712,00</td></tr><tr><td>ATF - Webinar</td><td class="r">0</td><td class="r">—</td><td class="r">11</td><td class="r">R$ 8.688,00</td></tr><tr><td>ATF - Vendas (closers e base)</td><td class="r">6</td><td class="r">R$ 5.142,99</td><td class="r">15</td><td class="r">R$ 14.587,00</td></tr><tr><td>ATF - Listas</td><td class="r">5</td><td class="r">R$ 3.695,00</td><td class="r">8</td><td class="r">R$ 7.844,50</td></tr><tr><td>ATF - Resgate</td><td class="r">3</td><td class="r">R$ 3.315,00</td><td class="r">1</td><td class="r">R$ 950,00</td></tr><tr><td><span style="color:var(--red)">Sem origem</span></td><td class="r">1</td><td class="r">R$ 1.900,00</td><td class="r">1</td><td class="r">R$ 599,00</td></tr></tbody>
+        <tfoot><tr><td>Total</td><td class="r">81</td><td class="r">R$ 60.934,67</td><td class="r">95</td><td class="r">R$ 81.380,50</td></tr></tfoot>
       </table></div>
-      <div class="note">Ticket médio de MRR: R$ 739 em novembro contra R$ 855 em 01–22/10.</div>
+      <div class="note">Ticket médio de MRR: R$ 752 em novembro contra R$ 857 em 01–26/10.</div>
     </div>
-    <div class="card"><div class="ct">Vendas e MRR por mês — 2026</div><div class="cs">Vendas totais (colunas) e MRR (linha) · consulta ao CRM · nov até 22/11</div><div class="ch" style="height:320px"><canvas id="cMesVendas"></canvas></div></div>
+    <div class="card"><div class="ct">Vendas e MRR por mês — 2026</div><div class="cs">Vendas totais (colunas) e MRR (linha) · consulta ao CRM · nov até 26/11</div><div class="ch" style="height:320px"><canvas id="cMesVendas"></canvas></div></div>
   </div>
 
   <div class="g2">
@@ -204,13 +209,15 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
       <div class="tw"><table>
         <thead><tr><th>Pipeline de origem</th><th class="r">Negócios</th><th class="r">MRR</th><th class="r">Setup</th><th class="r">Receita</th></tr></thead>
         <tbody>
-          <tr><td><b>ATF - Inbound</b></td><td class="r"><b>55</b></td><td class="r">R$ 38.391,68</td><td class="r">R$ 2.497,00</td><td class="r">R$ 40.888,68</td></tr>
-          <tr><td style="color:var(--red)">Nenhum valor</td><td class="r">8</td><td class="r">R$ 8.139,99</td><td class="r">R$ 0,00</td><td class="r">R$ 8.139,99</td></tr>
+          <tr><td><b>ATF - Inbound</b></td><td class="r"><b>66</b></td><td class="r">R$ 46.881,68</td><td class="r">R$ 2.743,00</td><td class="r">R$ 49.624,68</td></tr>
+          <tr><td>ATF - Vendas</td><td class="r">6</td><td class="r">R$ 5.142,99</td><td class="r">R$ 0,00</td><td class="r">R$ 5.142,99</td></tr>
           <tr><td>ATF - Listas</td><td class="r">5</td><td class="r">R$ 3.695,00</td><td class="r">R$ 0,00</td><td class="r">R$ 3.695,00</td></tr>
+          <tr><td>ATF - Resgate</td><td class="r">3</td><td class="r">R$ 3.315,00</td><td class="r">R$ 998,00</td><td class="r">R$ 4.313,00</td></tr>
+          <tr><td style="color:var(--red)">Nenhum valor</td><td class="r">1</td><td class="r">R$ 1.900,00</td><td class="r">R$ 0,00</td><td class="r">R$ 1.900,00</td></tr>
         </tbody>
-        <tfoot><tr><td>Total</td><td class="r">68</td><td class="r">R$ 50.226,67</td><td class="r">R$ 2.497,00</td><td class="r">R$ 52.723,67</td></tr></tfoot>
+        <tfoot><tr><td>Total</td><td class="r">81</td><td class="r">R$ 60.934,67</td><td class="r">R$ 3.741,00</td><td class="r">R$ 64.675,67</td></tr></tfoot>
       </table></div>
-      <div class="ins iw"><b>8 vendas sem pipeline de origem.</b> Somam R$ 8.140 de MRR (16% do mês) que não aparecem em nenhum canal. Preencher o campo “[ATF] Pipeline que gerou o negócio” corrige a atribuição.</div>
+      <div class="ins ig"><b>Só 1 venda segue sem pipeline de origem.</b> São R$ 1.900 de MRR (3% do mês). Na segunda eram 8 vendas e R$ 8.140.</div>
     </div>
     <div class="card">
       <div class="ct">MRR por pipeline de origem</div><div class="cs">[ATF] MÊS VENDAS</div>
@@ -219,38 +226,38 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
   </div>
 
   <div class="card">
-    <div class="ct">Vendas vindas de anúncios</div><div class="cs">[ATF] ESTE MÊS | REUNIÕES E VENDAS | ANÚNCIOS · 24 vendas com anúncio rastreado · R$ 15.074 MRR · R$ 1.248 setup (pipeline ATF - Vendas)</div>
+    <div class="ct">Vendas vindas de anúncios</div><div class="cs">[ATF] ESTE MÊS | REUNIÕES E VENDAS | ANÚNCIOS · 32 vendas com anúncio rastreado · R$ 19.436 MRR · R$ 2.492 setup (pipeline ATF - Vendas)</div>
     <div class="tw"><table>
       <thead><tr><th>Anúncio</th><th>Campanha</th><th>Público</th><th class="r">Vendas</th><th class="r">MRR</th><th class="r">Setup</th></tr></thead>
       <tbody id="tVendAd"></tbody>
     </table></div>
-    <div class="note">Um lead que interagiu com mais de um anúncio aparece em cada um deles. Por isso a soma das linhas (29 vendas, R$ 18.969) passa do total do painel (24 vendas, R$ 15.074).</div>
+    <div class="note">Um lead que interagiu com mais de um anúncio aparece em cada um deles. Por isso a soma das linhas (41 vendas, R$ 25.795) passa do total do painel (32 vendas, R$ 19.436).</div>
   </div>
 </section>
 
 <!-- ================= ANÚNCIOS ================= -->
 <section class="tab" id="ads">
-  <div class="sl">Investimento e eficiência · Meta + Google · investimento lançado até 22/11</div>
+  <div class="sl">Investimento e eficiência · Meta + Google · investimento lançado até 26/11</div>
   <div class="kpis">
-    <div class="k"><div class="kl">Investimento (01–22/11)</div><div class="kv" style="color:var(--blue)">R$ 20.534</div><div class="ks">planilha · ritmo do mês: R$ 28,0 mil · out: R$ 28,4 mil</div></div>
-    <div class="k"><div class="kl">CPL Meta</div><div class="kv" style="color:var(--red)">R$ 29,44</div><div class="ks"><span style="color:var(--red)">▲ 2%</span> vs out (R$ 28,76) · maior desde março</div></div>
-    <div class="k"><div class="kl">CPL Google</div><div class="kv" style="color:var(--amber)">R$ 163,28</div><div class="ks"><span style="color:var(--green)">▼ 20%</span> vs out (R$ 204,29)</div></div>
-    <div class="k"><div class="kl">CAC de mídia</div><div class="kv" style="color:var(--purple)">R$ 373</div><div class="ks">investimento ÷ 55 vendas inbound · out: R$ 373 · ago: R$ 265</div></div>
+    <div class="k"><div class="kl">Investimento (01–26/11)</div><div class="kv" style="color:var(--blue)">R$ 24.493</div><div class="ks">planilha · ritmo do mês: R$ 28,3 mil · out: R$ 28,4 mil</div></div>
+    <div class="k"><div class="kl">CPL Meta</div><div class="kv" style="color:var(--red)">R$ 29,59</div><div class="ks"><span style="color:var(--red)">▲ 3%</span> vs out (R$ 28,76) · maior desde março</div></div>
+    <div class="k"><div class="kl">CPL Google</div><div class="kv" style="color:var(--amber)">R$ 174,01</div><div class="ks"><span style="color:var(--green)">▼ 15%</span> vs out (R$ 204,29)</div></div>
+    <div class="k"><div class="kl">CAC de mídia</div><div class="kv" style="color:var(--purple)">R$ 371</div><div class="ks">investimento ÷ 66 vendas inbound · out: R$ 373 · ago: R$ 265</div></div>
     <div class="k"><div class="kl">ROAS (MRR + setup)</div><div class="kv" style="color:var(--red)">2,0×</div><div class="ks"><span style="color:var(--red)">▼</span> out: 2,6× · ago: 4,3×</div></div>
   </div>
 
   <div class="card">
     <div class="ct">Leitura da mídia paga</div><div class="cs">Investimento e leads por dia da planilha INBOUND GERAL · vendas e MRR do HubSpot</div>
-    <div class="ins ir"><b>O CPL do Meta é o maior desde março.</b> Com o investimento de 19 a 22/11 lançado, fica em R$ 29,44: acima de outubro (R$ 28,76) e 55% acima de junho (R$ 18,95). O ROAS foi de 4,3× em agosto para 2,0×.</div>
-    <div class="ins ir"><b>O CAC de mídia subiu para R$ 373, o mesmo de outubro.</b> Com o investimento completo até 22/11 (R$ 20,5 mil), cada venda inbound custou R$ 373 em mídia. Em agosto e setembro ficou perto de R$ 270.</div>
-    <div class="ins iw"><b>Google tem o CPL mais caro, mas o custo por venda é menor.</b> Cada lead de Google custa 5,5× o de Meta. Por venda, Google custa R$ 536 (R$ 3.755 ÷ 7) e Meta R$ 763 (R$ 16.779 ÷ 22).</div>
+    <div class="ins ir"><b>O CPL do Meta é o maior desde março.</b> Com investimento e leads até 26/11, fica em R$ 29,59: acima de outubro (R$ 28,76) e 56% acima de junho (R$ 18,95). O ROAS foi de 4,3× em agosto para 2,0×.</div>
+    <div class="ins iw"><b>O CAC de mídia está em R$ 371, no nível de outubro.</b> Com R$ 24,5 mil investidos até 26/11 e 66 vendas inbound, cada venda custou R$ 371 em mídia. Em agosto e setembro ficou perto de R$ 270.</div>
+    <div class="ins iw"><b>Google tem o CPL mais caro, mas o custo por venda é menor.</b> Cada lead de Google custa 5,9× o de Meta. Por venda, Google custa R$ 587 (R$ 4.698 ÷ 8) e Meta R$ 683 (R$ 19.795 ÷ 29).</div>
     <div class="ins iw"><b>Antes de mover verba para Google, lembre que a pesquisa-institucional é busca pela marca.</b> Ela captura demanda que outros canais geraram; mais verba nela não cria mais busca por “autoconf”.</div>
-    <div class="note">Investimento, leads e vendas cobrem o mesmo período (01–22/11). No Google, a planilha não registra leads de 19 a 22/11, igual ao HubSpot.</div>
+    <div class="note">Investimento, leads e vendas cobrem o mesmo período (01–26/11).</div>
   </div>
 
   <div class="g2">
-    <div class="card"><div class="ct">Investimento por mês</div><div class="cs">Meta + Google · planilha · nov até 22/11</div><div class="ch" style="height:280px"><canvas id="cInv"></canvas></div></div>
-    <div class="card"><div class="ct">CPL por mês</div><div class="cs">Meta e Google · planilha · nov até 22/11</div><div class="ch" style="height:280px"><canvas id="cCplMes"></canvas></div></div>
+    <div class="card"><div class="ct">Investimento por mês</div><div class="cs">Meta + Google · planilha · nov até 26/11</div><div class="ch" style="height:280px"><canvas id="cInv"></canvas></div></div>
+    <div class="card"><div class="ct">CPL por mês</div><div class="cs">Meta e Google · planilha · nov até 26/11</div><div class="ch" style="height:280px"><canvas id="cCplMes"></canvas></div></div>
   </div>
 
   <div class="card">
@@ -263,23 +270,23 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
         <tr><td>Ago</td><td class="r">R$ 19.502,65</td><td class="r">R$ 26,39</td><td class="r">R$ 4.302,75</td><td class="r">R$ 59,76</td><td class="r">4,3×</td></tr>
         <tr><td>Set</td><td class="r">R$ 19.650,61</td><td class="r">R$ 28,11</td><td class="r">R$ 3.370,16</td><td class="r">R$ 82,20</td><td class="r">3,8×</td></tr>
         <tr><td>Out</td><td class="r">R$ 23.469,91</td><td class="r">R$ 28,76</td><td class="r">R$ 4.902,97</td><td class="r">R$ 204,29</td><td class="r">2,6×</td></tr>
-        <tr><td><b>Nov (até 22/11)</b></td><td class="r"><b>R$ 16.778,52</b></td><td class="r"><b>R$ 29,44</b></td><td class="r"><b>R$ 3.755,35</b></td><td class="r"><b>R$ 163,28</b></td><td class="r"><b>2,0×</b></td></tr>
+        <tr><td><b>Nov (até 26/11)</b></td><td class="r"><b>R$ 19.794,67</b></td><td class="r"><b>R$ 29,59</b></td><td class="r"><b>R$ 4.698,21</b></td><td class="r"><b>R$ 174,01</b></td><td class="r"><b>2,0×</b></td></tr>
       </tbody>
     </table></div>
-    <div class="note">O ROAS de novembro usa o MRR e o setup das vendas inbound do HubSpot (R$ 38.392 + R$ 2.497). Os meses anteriores vêm da planilha.</div>
+    <div class="note">O ROAS de novembro usa o MRR e o setup das vendas inbound do HubSpot (R$ 46.882 + R$ 2.743). Os meses anteriores vêm da planilha.</div>
   </div>
 
-  <div class="sl">Anúncios Meta · novembro 2026 · 01 a 22/11</div>
+  <div class="sl">Anúncios Meta · novembro 2026 · 01 a 26/11</div>
   <div class="kpis">
-    <div class="k"><div class="kl">Leads com anúncio rastreado</div><div class="kv" style="color:var(--blue)">582</div><div class="ks">76% dos 766 leads inbound · soma por anúncio</div></div>
-    <div class="k"><div class="kl">Reuniões de anúncios</div><div class="kv" style="color:var(--purple)">77</div><div class="ks">50% das 155 reuniões (1 de Google)</div></div>
-    <div class="k"><div class="kl">Vendas de anúncios</div><div class="kv" style="color:var(--green)">24</div><div class="ks">R$ 15.074 MRR</div></div>
-    <div class="k"><div class="kl">Campanha com mais leads</div><div class="kv" style="color:var(--green);font-size:22px">Simulador</div><div class="ks">257 leads · 30 reuniões · 8 vendas</div></div>
+    <div class="k"><div class="kl">Leads com anúncio rastreado</div><div class="kv" style="color:var(--blue)">690</div><div class="ks">76% dos 908 leads inbound · soma por anúncio</div></div>
+    <div class="k"><div class="kl">Reuniões de anúncios</div><div class="kv" style="color:var(--purple)">102</div><div class="ks">52% das 195 reuniões (1 de Google)</div></div>
+    <div class="k"><div class="kl">Vendas de anúncios</div><div class="kv" style="color:var(--green)">32</div><div class="ks">R$ 19.436 MRR</div></div>
+    <div class="k"><div class="kl">Campanha com mais leads</div><div class="kv" style="color:var(--green);font-size:22px">Simulador</div><div class="ks">308 leads · 41 reuniões · 11 vendas</div></div>
   </div>
 
   <div class="g2">
     <div class="card"><div class="ct">Leads por campanha</div><div class="cs">ATF - LEAD POR ANÚNCIO | ESTE MÊS · somado por campanha</div><div class="ch" style="height:300px"><canvas id="cCamp"></canvas></div></div>
-    <div class="card"><div class="ct">Leads por fonte</div><div class="cs">Fonte original do tráfego · leads criados em 01 a 22/11 (766)</div><div class="ch" style="height:300px"><canvas id="cFonte"></canvas></div></div>
+    <div class="card"><div class="ct">Leads por fonte</div><div class="cs">Fonte original do tráfego · leads criados em 01 a 26/11 (908)</div><div class="ch" style="height:300px"><canvas id="cFonte"></canvas></div></div>
   </div>
 
   <div class="card">
@@ -288,10 +295,10 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
       <thead><tr><th>Campanha</th><th class="r">Leads</th><th class="r">Reuniões</th><th class="r">Lead → Reunião</th><th class="r">Vendas</th><th class="r">Reunião → Venda</th><th class="r">MRR</th></tr></thead>
       <tbody id="tCamp"></tbody>
     </table></div>
-    <div class="ins ig"><b>Renave Brasil converte melhor em reunião.</b> 21% dos leads viram reunião (28 de 134), com 7 vendas e R$ 3.493 de MRR.</div>
-    <div class="ins iw"><b>Simulador lidera em volume e receita.</b> 257 leads, 30 reuniões e 8 vendas, com R$ 5.790 de MRR.</div>
-    <div class="ins ir"><b>Agente de IA e Loja de Motos convertem pouco.</b> Agente de IA: 56 leads, 2 reuniões e nenhuma venda. Loja de Motos: 8 leads, 2 reuniões e nenhuma venda.</div>
-    <div class="ins ig"><b>Black Friday já vendeu.</b> 9 leads, 3 reuniões e 1 venda de R$ 849 de MRR.</div>
+    <div class="ins ig"><b>Renave Brasil converte melhor em reunião.</b> 22% dos leads viram reunião (32 de 146), com 8 vendas e R$ 3.892 de MRR.</div>
+    <div class="ins iw"><b>Simulador lidera em volume e receita.</b> 308 leads, 41 reuniões e 11 vendas, com R$ 7.887 de MRR.</div>
+    <div class="ins ir"><b>Agente de IA e Loja de Motos convertem pouco.</b> Agente de IA: 65 leads, 2 reuniões e nenhuma venda. Loja de Motos: 8 leads, 2 reuniões e nenhuma venda.</div>
+    <div class="ins ig"><b>Black Friday já vendeu.</b> 14 leads, 6 reuniões e 2 vendas, com R$ 1.348 de MRR.</div>
     <div class="note">O HubSpot não traz investimento por campanha. A aba Planilha compara os leads por campanha da planilha com os do HubSpot.</div>
   </div>
 
@@ -299,7 +306,7 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
     <div class="ct">Desempenho por público (Meta)</div><div class="cs">Campanhas principais (Simulador, Renave, Autoconf Pro, Agente de IA, Autoconf Pay, Artes, Loja de Motos) · público = conjunto de anúncios</div>
     <div class="tw"><table>
       <thead><tr><th>Público</th><th class="r">Leads</th><th class="r">Reuniões</th><th class="r">Lead → Reunião</th><th class="r">Vendas</th><th class="r">Reunião → Venda</th><th class="r">MRR</th></tr></thead>
-      <tbody><tr><td><b>Loja de Veículos</b></td><td class="r">296</td><td class="r">30</td><td class="r">10,1%</td><td class="r">8</td><td class="r">26,7%</td><td class="r">R$ 5.790,00</td></tr><tr><td><b>Gerente Concessionária</b></td><td class="r">147</td><td class="r">29</td><td class="r">19,7%</td><td class="r">10</td><td class="r">34,5%</td><td class="r">R$ 5.089,00</td></tr><tr><td><b>Vendedor de Automóveis</b></td><td class="r">87</td><td class="r">10</td><td class="r">11,5%</td><td class="r">2</td><td class="r">20,0%</td><td class="r">R$ 1.098,00</td></tr><tr><td><b>Vendedor de Carros</b></td><td class="r">22</td><td class="r">3</td><td class="r">13,6%</td><td class="r">1</td><td class="r">33,3%</td><td class="r">R$ 499,00</td></tr><tr><td><b>Loja de Motos</b></td><td class="r">8</td><td class="r">2</td><td class="r">—</td><td class="r">0</td><td class="r">0,0%</td><td class="r">R$ 0,00</td></tr></tbody>
+      <tbody><tr><td><b>Loja de Veículos</b></td><td class="r">361</td><td class="r">44</td><td class="r">12,2%</td><td class="r">11</td><td class="r">25,0%</td><td class="r">R$ 7.887,00</td></tr><tr><td><b>Gerente Concessionária</b></td><td class="r">165</td><td class="r">34</td><td class="r">20,6%</td><td class="r">12</td><td class="r">35,3%</td><td class="r">R$ 5.987,00</td></tr><tr><td><b>Vendedor de Automóveis</b></td><td class="r">95</td><td class="r">13</td><td class="r">13,7%</td><td class="r">3</td><td class="r">23,1%</td><td class="r">R$ 1.498,00</td></tr><tr><td><b>Vendedor de Carros</b></td><td class="r">26</td><td class="r">4</td><td class="r">15,4%</td><td class="r">1</td><td class="r">25,0%</td><td class="r">R$ 499,00</td></tr><tr><td><b>Loja de Motos</b></td><td class="r">8</td><td class="r">2</td><td class="r">—</td><td class="r">0</td><td class="r">0,0%</td><td class="r">R$ 0,00</td></tr></tbody>
     </table></div>
     <div class="note">Lead → Reunião só aparece com 10 leads ou mais. Reuniões e vendas do mês podem vir de leads de meses anteriores. Black Friday, Webinar, campanhas novas sem nome e campanhas antigas ficam fora desta tabela.</div>
   </div>
@@ -310,15 +317,15 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
       <thead><tr><th>Anúncio</th><th>Campanha</th><th>Público</th><th class="r">Reuniões</th><th class="r">Vendas</th><th class="r">MRR</th></tr></thead>
       <tbody id="tAds"></tbody>
     </table></div>
-    <div class="note">Total do painel, contando cada negócio uma vez: 77 reuniões (uma delas de Google Ads) e 24 vendas. A soma das linhas é maior porque um lead pode ter interagido com mais de um anúncio.</div>
+    <div class="note">Total do painel, contando cada negócio uma vez: 102 reuniões (uma delas de Google Ads) e 32 vendas. A soma das linhas é maior porque um lead pode ter interagido com mais de um anúncio.</div>
   </div>
 
-  <div class="sl" style="margin-top:28px">Google Ads · pesquisa · novembro 2026 · 01 a 22/11</div>
+  <div class="sl" style="margin-top:28px">Google Ads · pesquisa · novembro 2026 · 01 a 26/11</div>
   <div class="kpis">
-    <div class="k"><div class="kl">Leads de pesquisa paga</div><div class="kv" style="color:var(--amber)">23</div><div class="ks">3% dos 766 leads de novembro</div></div>
-    <div class="k"><div class="kl">Reuniões</div><div class="kv" style="color:var(--purple)">13</div><div class="ks">8% das 155 reuniões por fonte</div></div>
-    <div class="k"><div class="kl">Vendas</div><div class="kv" style="color:var(--green)">7</div><div class="ks">R$ 6.994 MRR · R$ 499 setup</div></div>
-    <div class="k"><div class="kl">Ticket médio MRR</div><div class="kv">R$ 999</div><div class="ks">Meta (social pago): R$ 667</div></div>
+    <div class="k"><div class="kl">Leads de pesquisa paga</div><div class="kv" style="color:var(--amber)">29</div><div class="ks">3% dos 908 leads de novembro</div></div>
+    <div class="k"><div class="kl">Reuniões</div><div class="kv" style="color:var(--purple)">17</div><div class="ks">9% das 195 reuniões por fonte</div></div>
+    <div class="k"><div class="kl">Vendas</div><div class="kv" style="color:var(--green)">8</div><div class="ks">R$ 8.592 MRR · R$ 499 setup</div></div>
+    <div class="k"><div class="kl">Ticket médio MRR</div><div class="kv">R$ 1.074</div><div class="ks">Meta (social pago): R$ 640</div></div>
   </div>
 
   <div class="card">
@@ -326,15 +333,17 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
     <div class="tw"><table>
       <thead><tr><th>Campanha</th><th class="r">Leads</th><th class="r">Reuniões</th><th class="r">Vendas</th><th class="r">Reunião → Venda</th><th class="r">MRR</th><th class="r">Setup</th></tr></thead>
       <tbody>
-        <tr><td><b>pesquisa-institucional</b></td><td class="r">16</td><td class="r">11</td><td class="r"><b style="color:var(--green)">7</b></td><td class="r">63,6%</td><td class="r">R$ 6.994,00</td><td class="r">R$ 499,00</td></tr>
+        <tr><td><b>pesquisa-institucional</b></td><td class="r">20</td><td class="r">14</td><td class="r"><b style="color:var(--green)">7</b></td><td class="r">50,0%</td><td class="r">R$ 6.994,00</td><td class="r">R$ 499,00</td></tr>
+        <tr><td><b>[el] [search] blindagem da marca</b></td><td class="r">1</td><td class="r">1</td><td class="r"><b style="color:var(--green)">1</b></td><td class="r">—</td><td class="r">R$ 1.598,00</td><td class="r">R$ 0,00</td></tr>
         <tr><td><b>pesquisa-soluções</b></td><td class="r">3</td><td class="r">0</td><td class="r">0</td><td class="r">—</td><td class="r">R$ 0,00</td><td class="r">R$ 0,00</td></tr>
-        <tr><td><b>[el] [search] blindagem da marca</b></td><td class="r">1</td><td class="r">1</td><td class="r">0</td><td class="r">—</td><td class="r">R$ 0,00</td><td class="r">R$ 0,00</td></tr>
-        <tr><td style="color:var(--t2)">Outras (campanha só com ID ou auto-tagged)</td><td class="r">3</td><td class="r">1</td><td class="r">0</td><td class="r">—</td><td class="r">R$ 0,00</td><td class="r">R$ 0,00</td></tr>
+        <tr><td style="color:var(--t2)">Outras (campanha só com ID ou auto-tagged)</td><td class="r">5</td><td class="r">2</td><td class="r">0</td><td class="r">—</td><td class="r">R$ 0,00</td><td class="r">R$ 0,00</td></tr>
       </tbody>
-      <tfoot><tr><td>Total</td><td class="r">23</td><td class="r">13</td><td class="r">7</td><td class="r">53,8%</td><td class="r">R$ 6.994,00</td><td class="r">R$ 499,00</td></tr></tfoot>
+      <tfoot><tr><td>Total</td><td class="r">29</td><td class="r">17</td><td class="r">8</td><td class="r">47,1%</td><td class="r">R$ 8.592,00</td><td class="r">R$ 499,00</td></tr></tfoot>
     </table></div>
-    <div class="ins ig"><b>Institucional concentra o resultado.</b> 16 dos 23 leads, 11 das 13 reuniões e todas as 7 vendas de pesquisa vêm de pesquisa-institucional, quase toda ela da busca pela marca “autoconf”.</div>
-    <div class="ins iw"><b>Soluções ainda não converteu.</b> 3 leads (avaliacao, renave e site), sem reunião nem venda. A planilha registra 22 leads de institucional e 1 de soluções, nenhum de 19 a 22/11.</div>
+    <div class="ins ig"><b>Institucional concentra o resultado.</b> 20 dos 29 leads, 14 das 17 reuniões e 7 das 8 vendas de pesquisa vêm de pesquisa-institucional, quase toda ela da busca pela marca “autoconf”.</div>
+    <div class="ins ig"><b>A campanha de blindagem da marca fechou a primeira venda.</b> Um lead, uma reunião e uma venda de R$ 1.598 de MRR, o maior ticket de pesquisa do mês.</div>
+    <div class="ins iw"><b>Soluções ainda não converteu.</b> 3 leads (avaliacao, renave e site), sem reunião nem venda.</div>
+    <div class="note">As vendas são negócios ganhos no pipeline ATF - Vendas em novembro cuja fonte original é pesquisa paga, então podem vir de leads de meses anteriores. CPL e custo por venda vêm da planilha, na seção de investimento.</div>
   </div>
 
   <div class="card">
@@ -342,82 +351,83 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
     <div class="tw"><table>
       <thead><tr><th>Termo</th><th>Campanha</th><th class="r">Leads</th></tr></thead>
       <tbody>
-        <tr><td>autoconf</td><td style="color:var(--t2)">pesquisa-institucional</td><td class="r">15</td></tr>
-        <tr><td>sistema-para-loja-de-veiculos</td><td style="color:var(--t2)">pesquisa-institucional</td><td class="r">1</td></tr>
+        <tr><td>autoconf</td><td style="color:var(--t2)">pesquisa-institucional</td><td class="r">18</td></tr>
+        <tr><td>sistema-para-loja-de-veiculos</td><td style="color:var(--t2)">pesquisa-institucional</td><td class="r">2</td></tr>
         <tr><td>avaliacao · renave · site</td><td style="color:var(--t2)">pesquisa-soluções</td><td class="r">3</td></tr>
+        <tr><td>unknown keywords (ssl)</td><td style="color:var(--t2)">auto-tagged ppc</td><td class="r">3</td></tr>
         <tr><td>autoconf</td><td style="color:var(--t2)">[el] [search] blindagem da marca</td><td class="r">1</td></tr>
         <tr><td>autoconf</td><td style="color:var(--t2)">campanha só com ID (22155009782)</td><td class="r">1</td></tr>
         <tr><td>unknown keywords (ssl)</td><td style="color:var(--t2)">campanha só com ID (23456544666)</td><td class="r">1</td></tr>
-        <tr><td>não informado</td><td style="color:var(--t2)">auto-tagged ppc</td><td class="r">1</td></tr>
       </tbody>
     </table></div>
   </div>
 
-  <div class="sl" style="margin-top:28px">Canais · Meta × Google × demais · 01 a 22/11</div>
+  <div class="sl" style="margin-top:28px">Canais · Meta × Google × demais · 01 a 26/11</div>
   <div class="card">
     <div class="ct">Leads, reuniões e vendas por fonte original</div><div class="cs">Consulta ao CRM · pipeline ATF - Inbound (leads e reuniões) e ATF - Vendas (vendas e MRR) · fonte original do negócio</div>
     <div class="tw"><table>
       <thead><tr><th>Fonte</th><th class="r">Leads</th><th class="r">Reuniões</th><th class="r">Vendas</th><th class="r">MRR</th><th class="r">Setup</th><th class="r">% do MRR</th></tr></thead>
-      <tbody><tr><td><b>Meta · social pago</b></td><td class="r">564</td><td class="r">72</td><td class="r"><b>22</b></td><td class="r">R$ 14.675,00</td><td class="r">R$ 998,00</td><td class="r">29%</td></tr><tr><td><b>Google · pesquisa paga</b></td><td class="r">23</td><td class="r">13</td><td class="r"><b>7</b></td><td class="r">R$ 6.994,00</td><td class="r">R$ 499,00</td><td class="r">14%</td></tr><tr><td>Fontes off-line</td><td class="r">59</td><td class="r">24</td><td class="r">21</td><td class="r">R$ 15.626,99</td><td class="r">R$ 500,00</td><td class="r">31%</td></tr><tr><td>Pesquisa orgânica</td><td class="r">36</td><td class="r">20</td><td class="r">6</td><td class="r">R$ 4.393,00</td><td class="r">R$ 0,00</td><td class="r">9%</td></tr><tr><td>Tráfego direto</td><td class="r">46</td><td class="r">18</td><td class="r">8</td><td class="r">R$ 5.544,00</td><td class="r">R$ 500,00</td><td class="r">11%</td></tr><tr><td>Social orgânico</td><td class="r">14</td><td class="r">5</td><td class="r">2</td><td class="r">R$ 1.098,00</td><td class="r">R$ 0,00</td><td class="r">2%</td></tr><tr><td>Outras campanhas, referências e IA</td><td class="r">23</td><td class="r">2</td><td class="r">2</td><td class="r">R$ 1.895,68</td><td class="r">R$ 0,00</td><td class="r">4%</td></tr><tr><td><span style="color:var(--t3)">Sem fonte</span></td><td class="r">1</td><td class="r">1</td><td class="r">0</td><td class="r">R$ 0,00</td><td class="r">R$ 0,00</td><td class="r">0%</td></tr></tbody>
-      <tfoot><tr><td>Total</td><td class="r">766</td><td class="r">155</td><td class="r">68</td><td class="r">R$ 50.226,67</td><td class="r">R$ 2.497,00</td><td class="r">100%</td></tr></tfoot>
+      <tbody><tr><td><b>Meta · social pago</b></td><td class="r">662</td><td class="r">94</td><td class="r"><b>29</b></td><td class="r">R$ 18.569,00</td><td class="r">R$ 2.242,00</td><td class="r">30%</td></tr><tr><td><b>Google · pesquisa paga</b></td><td class="r">29</td><td class="r">17</td><td class="r"><b>8</b></td><td class="r">R$ 8.592,00</td><td class="r">R$ 499,00</td><td class="r">14%</td></tr><tr><td>Fontes off-line</td><td class="r">80</td><td class="r">28</td><td class="r">23</td><td class="r">R$ 19.375,99</td><td class="r">R$ 500,00</td><td class="r">32%</td></tr><tr><td>Pesquisa orgânica</td><td class="r">42</td><td class="r">21</td><td class="r">7</td><td class="r">R$ 4.861,00</td><td class="r">R$ 0,00</td><td class="r">8%</td></tr><tr><td>Tráfego direto</td><td class="r">52</td><td class="r">25</td><td class="r">10</td><td class="r">R$ 6.543,00</td><td class="r">R$ 500,00</td><td class="r">11%</td></tr><tr><td>Social orgânico</td><td class="r">15</td><td class="r">6</td><td class="r">2</td><td class="r">R$ 1.098,00</td><td class="r">R$ 0,00</td><td class="r">2%</td></tr><tr><td>Outras campanhas, referências e IA</td><td class="r">28</td><td class="r">4</td><td class="r">2</td><td class="r">R$ 1.895,68</td><td class="r">R$ 0,00</td><td class="r">3%</td></tr></tbody>
+      <tfoot><tr><td>Total</td><td class="r">908</td><td class="r">195</td><td class="r">81</td><td class="r">R$ 60.934,67</td><td class="r">R$ 3.741,00</td><td class="r">100%</td></tr></tfoot>
     </table></div>
-    <div class="ins ig"><b>Pesquisa paga pesa mais nas vendas do que nos leads.</b> São 3% dos leads, mas 10% das vendas (7 de 68) e 14% do MRR. Meta tem 74% dos leads e 32% das vendas.</div>
-    <div class="ins iw"><b>Off-line é a maior fonte de receita do mês.</b> 59 leads, 21 vendas e R$ 15.627 de MRR (31%), um pouco acima de Meta (R$ 14.675).</div>
-    <div class="note">Os leads usam a data de criação (766); o painel usa a entrada em Novo lead (762). Reuniões e vendas batem com o painel.</div>
+    <div class="ins ig"><b>Pesquisa paga pesa mais nas vendas do que nos leads.</b> São 3% dos leads, mas 10% das vendas (8 de 81) e 14% do MRR. Meta tem 73% dos leads e 36% das vendas.</div>
+    <div class="ins iw"><b>Off-line é a maior fonte de receita do mês.</b> 80 leads, 23 vendas e R$ 19.376 de MRR (32%), um pouco acima de Meta (R$ 18.569).</div>
+    <div class="note">Os leads usam a data de criação (908); o painel usa a entrada em Novo lead (899). Reuniões e vendas batem com o painel.</div>
   </div>
 
-  <div class="sl" style="margin-top:28px">Canais além do pago · 01 a 22/11</div>
+  <div class="sl" style="margin-top:28px">Canais além do pago · 01 a 26/11</div>
   <div class="card">
     <div class="ct">De onde vêm os leads que não são de mídia paga</div><div class="cs">Detalhamento da fonte original no HubSpot · leads criados no período · o detalhe da planilha está na aba Planilha</div>
     <div class="tw"><table>
       <thead><tr><th>Canal</th><th>Detalhe</th><th class="r">Leads</th></tr></thead>
       <tbody>
-        <tr><td rowspan="4"><b>Fontes off-line</b> · 59</td><td style="color:var(--t2)">integração</td><td class="r">40</td></tr>
-        <tr><td style="color:var(--t2)">importação</td><td class="r">11</td></tr>
-        <tr><td style="color:var(--t2)">cadastro manual no CRM</td><td class="r">7</td></tr>
+        <tr><td rowspan="4"><b>Fontes off-line</b> · 80</td><td style="color:var(--t2)">integração</td><td class="r">54</td></tr>
+        <tr><td style="color:var(--t2)">importação</td><td class="r">12</td></tr>
+        <tr><td style="color:var(--t2)">cadastro manual no CRM</td><td class="r">11</td></tr>
         <tr><td style="color:var(--t2)">conversas</td><td class="r">1</td></tr>
-        <tr><td rowspan="5"><b>Tráfego direto</b> · 46</td><td style="color:var(--t2)">cadastro manual (pages.autoconf.com.br)</td><td class="r">26</td></tr>
-        <tr><td style="color:var(--t2)">site e blog</td><td class="r">12</td></tr>
+        <tr><td rowspan="5"><b>Tráfego direto</b> · 52</td><td style="color:var(--t2)">cadastro manual (pages.autoconf.com.br)</td><td class="r">28</td></tr>
+        <tr><td style="color:var(--t2)">site e blog</td><td class="r">15</td></tr>
         <tr><td style="color:var(--t2)">páginas de acesso a webinars</td><td class="r">3</td></tr>
         <tr><td style="color:var(--t2)">base de conhecimento do app</td><td class="r">2</td></tr>
-        <tr><td style="color:var(--t2)">formulário ou página sem identificação</td><td class="r">3</td></tr>
-        <tr><td><b>Pesquisa orgânica</b></td><td style="color:var(--t2)">Google (termo não informado)</td><td class="r"><b>36</b></td></tr>
-        <tr><td rowspan="2"><b>Social orgânico</b> · 14</td><td style="color:var(--t2)">Instagram</td><td class="r">12</td></tr>
+        <tr><td style="color:var(--t2)">formulário ou página sem identificação</td><td class="r">4</td></tr>
+        <tr><td><b>Pesquisa orgânica</b></td><td style="color:var(--t2)">Google (termo não informado)</td><td class="r"><b>42</b></td></tr>
+        <tr><td rowspan="2"><b>Social orgânico</b> · 15</td><td style="color:var(--t2)">Instagram</td><td class="r">13</td></tr>
         <tr><td style="color:var(--t2)">Facebook</td><td class="r">2</td></tr>
-        <tr><td rowspan="3"><b>Outras campanhas</b> · 12</td><td style="color:var(--t2)">webinar Renave (LP)</td><td class="r">6</td></tr>
+        <tr><td rowspan="3"><b>Outras campanhas</b> · 14</td><td style="color:var(--t2)">webinar Renave (LP)</td><td class="r">7</td></tr>
         <tr><td style="color:var(--t2)">campanhas Meta antigas e popup Renave</td><td class="r">5</td></tr>
-        <tr><td style="color:var(--t2)">site</td><td class="r">1</td></tr>
-        <tr><td rowspan="3"><b>Referências</b> · 9</td><td style="color:var(--t2)">linktr.ee</td><td class="r">5</td></tr>
+        <tr><td style="color:var(--t2)">site</td><td class="r">2</td></tr>
+        <tr><td rowspan="4"><b>Referências</b> · 10</td><td style="color:var(--t2)">linktr.ee</td><td class="r">5</td></tr>
         <tr><td style="color:var(--t2)">my.manychat.com</td><td class="r">3</td></tr>
+        <tr><td style="color:var(--t2)">rmcar.com.br</td><td class="r">1</td></tr>
         <tr><td style="color:var(--t2)">senaveiculos.com</td><td class="r">1</td></tr>
-        <tr><td><b>Referências de IA</b></td><td style="color:var(--t2)">chatgpt.com</td><td class="r"><b>2</b></td></tr>
-        <tr><td style="color:var(--t3)">Sem fonte</td><td></td><td class="r">1</td></tr>
+        <tr><td><b>Referências de IA</b></td><td style="color:var(--t2)">chatgpt.com</td><td class="r"><b>4</b></td></tr>
       </tbody>
-      <tfoot><tr><td>Total fora de mídia paga</td><td></td><td class="r">179</td></tr></tfoot>
+      <tfoot><tr><td>Total fora de mídia paga</td><td></td><td class="r">217</td></tr></tfoot>
     </table></div>
-    <div class="ins iw"><b>O off-line e o cadastro manual somam 85 leads (11% do mês).</b> Eles não passam por anúncio, mas entram no funil e na meta de MQL.</div>
+    <div class="ins iw"><b>O off-line e o cadastro manual somam 108 leads (12% do mês).</b> Eles não passam por anúncio, mas entram no funil e na meta de MQL.</div>
+    <div class="ins ig"><b>Referências de IA dobraram na semana.</b> O chatgpt.com passou de 2 para 4 leads no mês.</div>
   </div>
 </section>
 
 <!-- ================= CAMPANHAS ================= -->
 <section class="tab" id="campanhas">
-  <div class="sl">Campanhas, conjuntos e anúncios · Meta · novembro 2026 · até 23/11</div>
+  <div class="sl">Campanhas, conjuntos e anúncios · Meta · novembro 2026 · até 27/11</div>
   <div class="kpis">
-    <div class="k"><div class="kl">Anúncios com lead ou resultado</div><div class="kv" style="color:var(--blue)">56</div><div class="ks">46 ainda sem nome</div></div>
-    <div class="k"><div class="kl">Anúncios com venda</div><div class="kv" style="color:var(--green)">17</div><div class="ks">24 vendas · R$ 15.074 MRR (total do painel)</div></div>
-    <div class="k"><div class="kl">Líder em leads</div><div class="kv" style="color:var(--blue);font-size:22px">AN28</div><div class="ks">Simulador · 216 leads (37%)</div></div>
-    <div class="k"><div class="kl">Líder em MRR</div><div class="kv" style="color:var(--green);font-size:22px">AN28</div><div class="ks">R$ 5.790 · 38% do MRR de anúncios</div></div>
-    <div class="k"><div class="kl">Segundo em leads</div><div class="kv" style="color:var(--purple);font-size:22px">…830750</div><div class="ks">Renave · 87 leads · 21 reuniões · 5 vendas</div></div>
+    <div class="k"><div class="kl">Anúncios com lead ou resultado</div><div class="kv" style="color:var(--blue)">67</div><div class="ks">57 ainda sem nome</div></div>
+    <div class="k"><div class="kl">Anúncios com venda</div><div class="kv" style="color:var(--green)">23</div><div class="ks">32 vendas · R$ 19.436 MRR (total do painel)</div></div>
+    <div class="k"><div class="kl">Líder em leads</div><div class="kv" style="color:var(--blue);font-size:22px">AN28</div><div class="ks">Simulador · 259 leads (38%)</div></div>
+    <div class="k"><div class="kl">Líder em MRR</div><div class="kv" style="color:var(--green);font-size:22px">AN28</div><div class="ks">R$ 7.887 · 41% do MRR de anúncios</div></div>
+    <div class="k"><div class="kl">Segundo em leads</div><div class="kv" style="color:var(--purple);font-size:22px">…830750</div><div class="ks">Renave · 95 leads · 24 reuniões · 5 vendas</div></div>
   </div>
 
   <div class="card">
     <div class="ct">Leitura dos anúncios</div><div class="cs">Campanha → conjunto (público) → anúncio · leads, reuniões, vendas e MRR de novembro</div>
-    <div class="ins ig"><b>O AN28 carrega o Simulador e o mês.</b> Tem 37% dos leads rastreados (216 de 582), 8 das 24 vendas de anúncios e 38% do MRR (R$ 5.790). O Simulador depende de um único criativo.</div>
-    <div class="ins ig"><b>O melhor anúncio de Renave ainda não tem nome.</b> O ID …830750 tem 87 leads, 21 reuniões e 5 vendas com R$ 2.994 de MRR e R$ 749 de setup, no público Gerente Concessionária. Mande o nome dele que eu coloco.</div>
-    <div class="ins ir"><b>Nenhum anúncio de Agente de IA gerou venda.</b> São 7 anúncios e 56 leads, com 2 reuniões no mês.</div>
-    <div class="ins iw"><b>No Simulador, 94% dos leads vêm de um público.</b> Loja de Veículos tem 241 dos 257 leads.</div>
-    <div class="ins iw"><b>O teste GB_DDU (Advantage+) já tem resultado.</b> 5 leads, 3 reuniões e 1 venda de R$ 849, com 4 anúncios ativos.</div>
-    <div class="ins iw"><b>Campanhas sem leads em novembro ainda vendem.</b> Webinar e Webinar Renave somam 3 vendas (R$ 3.298) e GB_COEF, GB_ROTA e TA_ROTA mais 3 (R$ 1.497), de leads de meses anteriores.</div>
+    <div class="ins ig"><b>O AN28 carrega o Simulador e o mês.</b> Tem 38% dos leads rastreados (259 de 690), 11 das 32 vendas de anúncios e 41% do MRR (R$ 7.887). O Simulador depende de um único criativo.</div>
+    <div class="ins ig"><b>O melhor anúncio de Renave ainda não tem nome.</b> O ID …830750 tem 95 leads, 24 reuniões e 5 vendas com R$ 2.994 de MRR e R$ 749 de setup, no público Gerente Concessionária. Mande o nome dele que eu coloco.</div>
+    <div class="ins ir"><b>Nenhum anúncio de Agente de IA gerou venda.</b> São 7 anúncios e 65 leads, com 2 reuniões no mês.</div>
+    <div class="ins iw"><b>No Simulador, 94% dos leads vêm de um público.</b> Loja de Veículos tem 291 dos 308 leads.</div>
+    <div class="ins iw"><b>Os testes GB_DDU já vendem.</b> O Advantage+ soma 7 leads, 4 reuniões e 2 vendas (R$ 1.348 de MRR). O teste de lookalike de clientes, novo na semana, tem 3 leads, 2 reuniões e 1 venda de R$ 998.</div>
+    <div class="ins iw"><b>Campanhas sem leads em novembro ainda vendem.</b> Webinar e Webinar Renave somam 5 vendas (R$ 4.234) e GB_COEF, GB_ROTA e TA_ROTA mais 4 (R$ 1.996), de leads de meses anteriores.</div>
   </div>
 
   <div class="card">
@@ -430,50 +440,50 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
     <div class="tw"><table>
       <thead><tr><th>Campanha · conjunto · anúncio</th><th class="r">Leads</th><th class="r">Reuniões</th><th class="r">Lead → Reunião</th><th class="r">Vendas</th><th class="r">Reunião → Venda</th><th class="r">MRR</th><th class="r">Setup</th></tr></thead>
       <tbody id="tCampTree"></tbody>
-      <tfoot><tr><td>Total (soma das linhas)</td><td class="r">582</td><td class="r">90</td><td class="r">15,5%</td><td class="r">29</td><td class="r">—</td><td class="r">R$ 18.969,00</td><td class="r">R$ 1.248,00</td></tr></tfoot>
+      <tfoot><tr><td>Total (soma das linhas)</td><td class="r">690</td><td class="r">123</td><td class="r">17,8%</td><td class="r">41</td><td class="r">—</td><td class="r">R$ 25.795,00</td><td class="r">R$ 2.984,00</td></tr></tfoot>
     </table></div>
-    <div class="note">O painel conta cada negócio uma vez: 77 reuniões (76 de Meta e 1 de Google) e 24 vendas (R$ 15.074 de MRR). A soma das linhas é maior porque um lead pode ter interagido com mais de um anúncio. Há ainda 200 leads sem anúncio identificado.</div>
+    <div class="note">O painel conta cada negócio uma vez: 102 reuniões (101 de Meta e 1 de Google) e 32 vendas (R$ 19.436 de MRR). A soma das linhas é maior porque um lead pode ter interagido com mais de um anúncio. Há ainda 242 leads sem anúncio identificado.</div>
     <div class="note">O HubSpot entrega só o ID do anúncio. Os nomes AN16, AN28, AN65, AN73, AN76 e AN121 foram associados à mão; os demais aparecem como “Anúncio …” com 6 dígitos do ID.</div>
   </div>
 </section>
 
 <!-- ================= PLANILHA ================= -->
 <section class="tab" id="planilha">
-  <div class="sl">Planilha INBOUND GERAL (organizado) · leads e investimento lançados até 22/11</div>
+  <div class="sl">Planilha INBOUND GERAL (organizado) · leads e investimento lançados até 26/11</div>
   <div class="kpis">
-    <div class="k"><div class="kl">Leads na planilha · nov</div><div class="kv" style="color:var(--blue)">757</div><div class="ks">Meta 570 · WhatsApp 36 · orgânico 76 · Google 23</div></div>
-    <div class="k"><div class="kl">Contratos inbound · nov</div><div class="kv" style="color:var(--green)">56</div><div class="ks">de 77 contratos (73%) · HubSpot: 55 de 68</div></div>
-    <div class="k"><div class="kl">MRR · nov</div><div class="kv" style="color:var(--green)">R$ 38.890</div><div class="ks">ticket R$ 694 · HubSpot: R$ 38.392</div></div>
-    <div class="k"><div class="kl">CAC mídia inbound</div><div class="kv" style="color:var(--purple)">R$ 367</div><div class="ks">out: R$ 373 · ago: R$ 265 (melhor do ano)</div></div>
-    <div class="k"><div class="kl">Lead → contrato inbound</div><div class="kv" style="color:var(--amber)">7,4%</div><div class="ks">3º melhor do ano · ago: 8,3%</div></div>
+    <div class="k"><div class="kl">Leads na planilha · nov</div><div class="kv" style="color:var(--blue)">894</div><div class="ks">Meta 669 · orgânico 86 · WhatsApp 50 · Google 27</div></div>
+    <div class="k"><div class="kl">Contratos inbound · nov</div><div class="kv" style="color:var(--green)">68</div><div class="ks">de 92 contratos (74%) · HubSpot: 66 de 81</div></div>
+    <div class="k"><div class="kl">MRR · nov</div><div class="kv" style="color:var(--green)">R$ 48.979</div><div class="ks">ticket R$ 720 · HubSpot: R$ 46.882</div></div>
+    <div class="k"><div class="kl">CAC mídia inbound</div><div class="kv" style="color:var(--purple)">R$ 360</div><div class="ks">out: R$ 373 · ago: R$ 265 (melhor do ano)</div></div>
+    <div class="k"><div class="kl">Lead → contrato inbound</div><div class="kv" style="color:var(--amber)">7,6%</div><div class="ks">3º melhor do ano · ago: 8,3%</div></div>
   </div>
 
   <div class="card">
     <div class="ct">Leitura da planilha</div><div class="cs">O que a planilha mostra além do HubSpot · e onde as duas fontes não batem</div>
-    <div class="ins ir"><b>Com o investimento completo, o CPL do Meta é R$ 29,44 e o CAC R$ 367.</b> O CPL é o maior desde março (R$ 34,30). O CAC voltou ao nível de outubro (R$ 373), depois de R$ 265 a R$ 284 entre julho e setembro. O ROAS da planilha caiu para 2,0×.</div>
-    <div class="ins ig"><b>O popup BlackConf é a maior fonte orgânica do mês.</b> Trouxe 28 dos 76 leads orgânicos (37%) desde 06/11. Lead Chatbot e Live Instagram somam mais 22.</div>
-    <div class="ins iw"><b>Metade do social vem do ManyChat.</b> 15 dos 30 leads de social são seguidores do Instagram que entraram pela automação de boas-vindas.</div>
-    <div class="ins iw"><b>WhatsApp caiu.</b> São 36 leads em novembro, contra 79 em outubro e 76 em setembro; o ritmo projeta cerca de 49 no mês.</div>
-    <div class="ins iw"><b>Indicação pelos SDRs desacelerou.</b> 17 indicações cadastradas em 22 dias, contra 34 em outubro. Bruno, Leonardo e Samuel têm 4 cada.</div>
-    <div class="ins iw"><b>Planilha e HubSpot divergem em detalhes.</b> Contratos inbound 56 × 55, MRR R$ 38.890 × R$ 38.392 e setup R$ 2.743 × R$ 2.497 (a planilha ainda tem o valor de 17/11). Leads Meta: 570 × 564.</div>
+    <div class="ins ir"><b>O CPL do Meta segue em R$ 29,59 e o CAC em R$ 360.</b> O CPL é o maior desde março (R$ 34,30). O CAC está perto do nível de outubro (R$ 373), depois de R$ 265 a R$ 284 entre julho e setembro. O ROAS da planilha está em 2,1×.</div>
+    <div class="ins ig"><b>O popup BlackConf é a maior fonte orgânica do mês.</b> Trouxe 36 dos 86 leads orgânicos (42%) desde 06/11, 8 deles entre 23 e 26/11. Lead Chatbot e Live Instagram somam mais 22.</div>
+    <div class="ins iw"><b>Metade do social vem do ManyChat.</b> 16 dos 34 leads de social são seguidores do Instagram que entraram pela automação de boas-vindas.</div>
+    <div class="ins iw"><b>WhatsApp reagiu, mas segue abaixo de outubro.</b> Foram 14 leads entre 23 e 26/11 e o mês soma 50; o ritmo projeta cerca de 58, contra 79 em outubro.</div>
+    <div class="ins iw"><b>Indicação pelos SDRs desacelerou.</b> 20 indicações cadastradas em 26 dias, contra 34 em outubro. Bruno e Leonardo têm 5 cada.</div>
+    <div class="ins iw"><b>Planilha e HubSpot divergem em detalhes.</b> Contratos inbound 68 × 66, MRR R$ 48.979 × R$ 46.882 e leads Meta 669 × 662. O setup agora bate nas duas fontes (R$ 2.743).</div>
   </div>
 
   <div class="g2">
-    <div class="card"><div class="ct">Leads por fonte — mês a mês</div><div class="cs">Aba DASHBORD da planilha · fev a nov (nov até 22/11)</div><div class="ch" style="height:320px"><canvas id="cPlFontes"></canvas></div></div>
+    <div class="card"><div class="ct">Leads por fonte — mês a mês</div><div class="cs">Aba DASHBORD da planilha · fev a nov (nov até 26/11)</div><div class="ch" style="height:320px"><canvas id="cPlFontes"></canvas></div></div>
     <div class="card"><div class="ct">CAC de mídia e conversão lead → contrato</div><div class="cs">Aba DASHBORD · CAC = investimento Meta + Google ÷ contratos inbound</div><div class="ch" style="height:320px"><canvas id="cPlCac"></canvas></div></div>
   </div>
 
   <div class="card">
-    <div class="ct">Meta Ads dia a dia — novembro</div><div class="cs">Abas META ADS e TOTAL | DIA A DIA · investimento e leads até 22/11</div>
+    <div class="ct">Meta Ads dia a dia — novembro</div><div class="cs">Abas META ADS e TOTAL | DIA A DIA · investimento e leads até 26/11</div>
     <div class="ch" style="height:300px"><canvas id="cPlDia"></canvas></div>
-    <div class="note">Os dias de maior CPL foram 06/11 (R$ 54,88) e 13/11 (R$ 52,98), ambos com menos de 15 leads. O investimento diário oscila entre R$ 600 e R$ 930; 22/11 teve o segundo maior gasto do mês (R$ 913,78) e 35 leads.</div>
+    <div class="note">Os dias de maior CPL foram 06/11 (R$ 54,88) e 13/11 (R$ 52,98), ambos com menos de 15 leads. O investimento diário oscila entre R$ 600 e R$ 930. Entre 23 e 26/11 o CPL ficou entre R$ 27 e R$ 35.</div>
   </div>
 
   <div class="card">
-    <div class="ct">Indicadores mês a mês</div><div class="cs">Aba DASHBORD · nov* = parcial, até 22/11</div>
+    <div class="ct">Indicadores mês a mês</div><div class="cs">Aba DASHBORD · nov* = parcial, até 26/11</div>
     <div class="tw"><table>
       <thead><tr><th>Mês</th><th class="r">Contratos</th><th class="r">Inbound</th><th class="r">% inbound</th><th class="r">Invest. Meta</th><th class="r">Invest. Google</th><th class="r">CPL Meta</th><th class="r">CPL Google</th><th class="r">MRR</th><th class="r">Ticket</th><th class="r">Setup</th><th class="r">ROAS</th><th class="r">CAC</th><th class="r">Lead → contrato</th></tr></thead>
-      <tbody><tr><td>Jan</td><td class="r">43</td><td class="r">26</td><td class="r">60%</td><td class="r">R$ 17.436,68</td><td class="r">R$ 1.456,31</td><td class="r">R$ 35,08</td><td class="r">R$ 291,26</td><td class="r">R$ 28.284,94</td><td class="r">R$ 1.087,88</td><td class="r">R$ 15.326,54</td><td class="r">2,3×</td><td class="r">R$ 727</td><td class="r">—</td></tr><tr><td>Fev</td><td class="r">31</td><td class="r">15</td><td class="r">48%</td><td class="r">R$ 14.514,70</td><td class="r">R$ 1.746,26</td><td class="r">R$ 29,68</td><td class="r">R$ 87,31</td><td class="r">R$ 18.615,63</td><td class="r">R$ 1.241,04</td><td class="r">R$ 13.812,70</td><td class="r">2,0×</td><td class="r">R$ 1.084</td><td class="r">2,5%</td></tr><tr><td>Mar</td><td class="r">47</td><td class="r">35</td><td class="r">74%</td><td class="r">R$ 14.270,20</td><td class="r">R$ 1.916,14</td><td class="r">R$ 34,30</td><td class="r">R$ 106,45</td><td class="r">R$ 44.103,75</td><td class="r">R$ 1.260,11</td><td class="r">R$ 26.468,84</td><td class="r">4,4×</td><td class="r">R$ 462</td><td class="r">7,1%</td></tr><tr><td>Abr</td><td class="r">32</td><td class="r">20</td><td class="r">62%</td><td class="r">R$ 15.959,76</td><td class="r">R$ 1.592,32</td><td class="r">R$ 20,28</td><td class="r">R$ 88,46</td><td class="r">R$ 26.919,90</td><td class="r">R$ 1.346,00</td><td class="r">R$ 6.939,00</td><td class="r">1,9×</td><td class="r">R$ 878</td><td class="r">2,3%</td></tr><tr><td>Mai</td><td class="r">55</td><td class="r">45</td><td class="r">82%</td><td class="r">R$ 20.274,55</td><td class="r">R$ 3.581,52</td><td class="r">R$ 20,50</td><td class="r">R$ 71,63</td><td class="r">R$ 54.728,00</td><td class="r">R$ 1.216,18</td><td class="r">R$ 25.389,00</td><td class="r">3,4×</td><td class="r">R$ 530</td><td class="r">3,8%</td></tr><tr><td>Jun</td><td class="r">40</td><td class="r">34</td><td class="r">85%</td><td class="r">R$ 18.802,63</td><td class="r">R$ 4.763,72</td><td class="r">R$ 18,95</td><td class="r">R$ 153,67</td><td class="r">R$ 39.721,00</td><td class="r">R$ 1.168,26</td><td class="r">R$ 14.474,50</td><td class="r">2,3×</td><td class="r">R$ 693</td><td class="r">2,6%</td></tr><tr><td>Jul</td><td class="r">97</td><td class="r">81</td><td class="r">84%</td><td class="r">R$ 19.154,79</td><td class="r">R$ 3.813,17</td><td class="r">R$ 21,52</td><td class="r">R$ 24,92</td><td class="r">R$ 71.631,10</td><td class="r">R$ 884,33</td><td class="r">R$ 26.689,00</td><td class="r">4,3×</td><td class="r">R$ 284</td><td class="r">5,9%</td></tr><tr><td>Ago</td><td class="r">115</td><td class="r">90</td><td class="r">78%</td><td class="r">R$ 19.502,65</td><td class="r">R$ 4.302,75</td><td class="r">R$ 26,39</td><td class="r">R$ 59,76</td><td class="r">R$ 77.696,00</td><td class="r">R$ 863,29</td><td class="r">R$ 23.971,50</td><td class="r">4,3×</td><td class="r">R$ 264</td><td class="r">8,3%</td></tr><tr><td>Set</td><td class="r">117</td><td class="r">82</td><td class="r">70%</td><td class="r">R$ 19.650,61</td><td class="r">R$ 3.370,16</td><td class="r">R$ 28,11</td><td class="r">R$ 82,20</td><td class="r">R$ 72.899,00</td><td class="r">R$ 889,01</td><td class="r">R$ 14.701,75</td><td class="r">3,8×</td><td class="r">R$ 281</td><td class="r">8,2%</td></tr><tr><td>Out</td><td class="r">117</td><td class="r">76</td><td class="r">65%</td><td class="r">R$ 23.469,91</td><td class="r">R$ 4.902,97</td><td class="r">R$ 28,76</td><td class="r">R$ 204,29</td><td class="r">R$ 61.093,00</td><td class="r">R$ 803,86</td><td class="r">R$ 11.884,00</td><td class="r">2,6×</td><td class="r">R$ 373</td><td class="r">7,0%</td></tr><tr><td><b>Nov*</b></td><td class="r">77</td><td class="r">56</td><td class="r">73%</td><td class="r">R$ 16.778,52</td><td class="r">R$ 3.755,35</td><td class="r">R$ 29,44</td><td class="r">R$ 163,28</td><td class="r">R$ 38.890,00</td><td class="r">R$ 694,46</td><td class="r">R$ 2.743,00</td><td class="r">2,0×</td><td class="r">R$ 367</td><td class="r">7,4%</td></tr></tbody>
+      <tbody><tr><td>Jan</td><td class="r">43</td><td class="r">26</td><td class="r">60%</td><td class="r">R$ 17.436,68</td><td class="r">R$ 1.456,31</td><td class="r">R$ 35,08</td><td class="r">R$ 291,26</td><td class="r">R$ 28.284,94</td><td class="r">R$ 1.087,88</td><td class="r">R$ 15.326,54</td><td class="r">2,3×</td><td class="r">R$ 727</td><td class="r">—</td></tr><tr><td>Fev</td><td class="r">31</td><td class="r">15</td><td class="r">48%</td><td class="r">R$ 14.514,70</td><td class="r">R$ 1.746,26</td><td class="r">R$ 29,68</td><td class="r">R$ 87,31</td><td class="r">R$ 18.615,63</td><td class="r">R$ 1.241,04</td><td class="r">R$ 13.812,70</td><td class="r">2,0×</td><td class="r">R$ 1.084</td><td class="r">2,5%</td></tr><tr><td>Mar</td><td class="r">47</td><td class="r">35</td><td class="r">74%</td><td class="r">R$ 14.270,20</td><td class="r">R$ 1.916,14</td><td class="r">R$ 34,30</td><td class="r">R$ 106,45</td><td class="r">R$ 44.103,75</td><td class="r">R$ 1.260,11</td><td class="r">R$ 26.468,84</td><td class="r">4,4×</td><td class="r">R$ 462</td><td class="r">7,1%</td></tr><tr><td>Abr</td><td class="r">32</td><td class="r">20</td><td class="r">62%</td><td class="r">R$ 15.959,76</td><td class="r">R$ 1.592,32</td><td class="r">R$ 20,28</td><td class="r">R$ 88,46</td><td class="r">R$ 26.919,90</td><td class="r">R$ 1.346,00</td><td class="r">R$ 6.939,00</td><td class="r">1,9×</td><td class="r">R$ 878</td><td class="r">2,3%</td></tr><tr><td>Mai</td><td class="r">55</td><td class="r">45</td><td class="r">82%</td><td class="r">R$ 20.274,55</td><td class="r">R$ 3.581,52</td><td class="r">R$ 20,50</td><td class="r">R$ 71,63</td><td class="r">R$ 54.728,00</td><td class="r">R$ 1.216,18</td><td class="r">R$ 25.389,00</td><td class="r">3,4×</td><td class="r">R$ 530</td><td class="r">3,8%</td></tr><tr><td>Jun</td><td class="r">40</td><td class="r">34</td><td class="r">85%</td><td class="r">R$ 18.802,63</td><td class="r">R$ 4.763,72</td><td class="r">R$ 18,95</td><td class="r">R$ 153,67</td><td class="r">R$ 39.721,00</td><td class="r">R$ 1.168,26</td><td class="r">R$ 14.474,50</td><td class="r">2,3×</td><td class="r">R$ 693</td><td class="r">2,6%</td></tr><tr><td>Jul</td><td class="r">97</td><td class="r">81</td><td class="r">84%</td><td class="r">R$ 19.154,79</td><td class="r">R$ 3.813,17</td><td class="r">R$ 21,52</td><td class="r">R$ 24,92</td><td class="r">R$ 71.631,10</td><td class="r">R$ 884,33</td><td class="r">R$ 26.689,00</td><td class="r">4,3×</td><td class="r">R$ 284</td><td class="r">5,9%</td></tr><tr><td>Ago</td><td class="r">115</td><td class="r">90</td><td class="r">78%</td><td class="r">R$ 19.502,65</td><td class="r">R$ 4.302,75</td><td class="r">R$ 26,39</td><td class="r">R$ 59,76</td><td class="r">R$ 77.696,00</td><td class="r">R$ 863,29</td><td class="r">R$ 23.971,50</td><td class="r">4,3×</td><td class="r">R$ 264</td><td class="r">8,3%</td></tr><tr><td>Set</td><td class="r">117</td><td class="r">82</td><td class="r">70%</td><td class="r">R$ 19.650,61</td><td class="r">R$ 3.370,16</td><td class="r">R$ 28,11</td><td class="r">R$ 82,20</td><td class="r">R$ 72.899,00</td><td class="r">R$ 889,01</td><td class="r">R$ 14.701,75</td><td class="r">3,8×</td><td class="r">R$ 281</td><td class="r">8,2%</td></tr><tr><td>Out</td><td class="r">117</td><td class="r">76</td><td class="r">65%</td><td class="r">R$ 23.469,91</td><td class="r">R$ 4.902,97</td><td class="r">R$ 28,76</td><td class="r">R$ 204,29</td><td class="r">R$ 61.093,00</td><td class="r">R$ 803,86</td><td class="r">R$ 11.884,00</td><td class="r">2,6×</td><td class="r">R$ 373</td><td class="r">7,0%</td></tr><tr><td><b>Nov*</b></td><td class="r">92</td><td class="r">68</td><td class="r">74%</td><td class="r">R$ 19.794,67</td><td class="r">R$ 4.698,21</td><td class="r">R$ 29,59</td><td class="r">R$ 174,01</td><td class="r">R$ 48.978,68</td><td class="r">R$ 720,27</td><td class="r">R$ 2.743,00</td><td class="r">2,1×</td><td class="r">R$ 360</td><td class="r">7,6%</td></tr></tbody>
     </table></div>
     <div class="note">ROAS = (MRR + setup) ÷ investimento. CAC = investimento Meta + Google ÷ contratos inbound.</div>
   </div>
@@ -482,43 +492,43 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
     <div class="ct">Leads por fonte — tabela</div><div class="cs">Aba DASHBORD · fev a nov</div>
     <div class="tw"><table>
       <thead><tr><th>Fonte</th><th class="r">fev</th><th class="r">mar</th><th class="r">abr</th><th class="r">mai</th><th class="r">jun</th><th class="r">jul</th><th class="r">ago</th><th class="r">set</th><th class="r">out</th><th class="r">nov</th></tr></thead>
-      <tbody><tr><td>Meta Ads</td><td class="r">489</td><td class="r">416</td><td class="r">787</td><td class="r">989</td><td class="r">992</td><td class="r">890</td><td class="r">739</td><td class="r">699</td><td class="r">816</td><td class="r">570</td></tr><tr><td>WhatsApp</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">46</td><td class="r">112</td><td class="r">—</td><td class="r">69</td><td class="r">76</td><td class="r">79</td><td class="r">36</td></tr><tr><td>Google Ads</td><td class="r">20</td><td class="r">18</td><td class="r">18</td><td class="r">50</td><td class="r">31</td><td class="r">153</td><td class="r">72</td><td class="r">41</td><td class="r">24</td><td class="r">23</td></tr><tr><td>Orgânico</td><td class="r">57</td><td class="r">44</td><td class="r">51</td><td class="r">35</td><td class="r">70</td><td class="r">83</td><td class="r">56</td><td class="r">67</td><td class="r">79</td><td class="r">76</td></tr><tr><td>Blog</td><td class="r">5</td><td class="r">4</td><td class="r">1</td><td class="r">7</td><td class="r">3</td><td class="r">5</td><td class="r">6</td><td class="r">8</td><td class="r">5</td><td class="r">1</td></tr><tr><td>Social</td><td class="r">13</td><td class="r">8</td><td class="r">8</td><td class="r">27</td><td class="r">38</td><td class="r">83</td><td class="r">115</td><td class="r">70</td><td class="r">31</td><td class="r">30</td></tr><tr><td>Referência</td><td class="r">5</td><td class="r">6</td><td class="r">4</td><td class="r">8</td><td class="r">8</td><td class="r">6</td><td class="r">8</td><td class="r">7</td><td class="r">4</td><td class="r">3</td></tr><tr><td>Indicação (cadastro + e-mail)</td><td class="r">—</td><td class="r">—</td><td class="r">9</td><td class="r">16</td><td class="r">5</td><td class="r">22</td><td class="r">24</td><td class="r">30</td><td class="r">34</td><td class="r">17</td></tr><tr><td>Insta Rodrigo</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">33</td><td class="r">2</td><td class="r">—</td><td class="r">2</td><td class="r">2</td><td class="r">1</td></tr><tr><td>Webinar</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">119</td><td class="r">—</td><td class="r">4</td><td class="r">8</td><td class="r">—</td></tr><tr><td>DLPL</td><td class="r">—</td><td class="r">—</td><td class="r">1</td><td class="r">1</td><td class="r">1</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td></tr><tr><td><b>Total</b></td><td class="r"><b>589</b></td><td class="r"><b>496</b></td><td class="r"><b>879</b></td><td class="r"><b>1.179</b></td><td class="r"><b>1.293</b></td><td class="r"><b>1.363</b></td><td class="r"><b>1.089</b></td><td class="r"><b>1.004</b></td><td class="r"><b>1.082</b></td><td class="r"><b>757</b></td></tr></tbody>
+      <tbody><tr><td>Meta Ads</td><td class="r">489</td><td class="r">416</td><td class="r">787</td><td class="r">989</td><td class="r">992</td><td class="r">890</td><td class="r">739</td><td class="r">699</td><td class="r">816</td><td class="r">669</td></tr><tr><td>WhatsApp</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">46</td><td class="r">112</td><td class="r">—</td><td class="r">69</td><td class="r">76</td><td class="r">79</td><td class="r">50</td></tr><tr><td>Google Ads</td><td class="r">20</td><td class="r">18</td><td class="r">18</td><td class="r">50</td><td class="r">31</td><td class="r">153</td><td class="r">72</td><td class="r">41</td><td class="r">24</td><td class="r">27</td></tr><tr><td>Orgânico</td><td class="r">57</td><td class="r">44</td><td class="r">51</td><td class="r">35</td><td class="r">70</td><td class="r">83</td><td class="r">56</td><td class="r">67</td><td class="r">79</td><td class="r">86</td></tr><tr><td>Blog</td><td class="r">5</td><td class="r">4</td><td class="r">1</td><td class="r">7</td><td class="r">3</td><td class="r">5</td><td class="r">6</td><td class="r">8</td><td class="r">5</td><td class="r">1</td></tr><tr><td>Social</td><td class="r">13</td><td class="r">8</td><td class="r">8</td><td class="r">27</td><td class="r">38</td><td class="r">83</td><td class="r">115</td><td class="r">70</td><td class="r">31</td><td class="r">34</td></tr><tr><td>Referência</td><td class="r">5</td><td class="r">6</td><td class="r">4</td><td class="r">8</td><td class="r">8</td><td class="r">6</td><td class="r">8</td><td class="r">7</td><td class="r">4</td><td class="r">6</td></tr><tr><td>Indicação (cadastro + e-mail)</td><td class="r">—</td><td class="r">—</td><td class="r">9</td><td class="r">16</td><td class="r">5</td><td class="r">22</td><td class="r">24</td><td class="r">30</td><td class="r">34</td><td class="r">20</td></tr><tr><td>Insta Rodrigo</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">33</td><td class="r">2</td><td class="r">—</td><td class="r">2</td><td class="r">2</td><td class="r">1</td></tr><tr><td>Webinar</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">119</td><td class="r">—</td><td class="r">4</td><td class="r">8</td><td class="r">—</td></tr><tr><td>DLPL</td><td class="r">—</td><td class="r">—</td><td class="r">1</td><td class="r">1</td><td class="r">1</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td></tr><tr><td><b>Total</b></td><td class="r"><b>589</b></td><td class="r"><b>496</b></td><td class="r"><b>879</b></td><td class="r"><b>1.179</b></td><td class="r"><b>1.293</b></td><td class="r"><b>1.363</b></td><td class="r"><b>1.089</b></td><td class="r"><b>1.004</b></td><td class="r"><b>1.082</b></td><td class="r"><b>894</b></td></tr></tbody>
     </table></div>
   </div>
 
   <div class="g2">
     <div class="card">
-      <div class="ct">Leads Meta por campanha · planilha × HubSpot</div><div class="cs">Planilha (aba META ADS, 01–22/11) × HubSpot (ATF - LEAD POR ANÚNCIO, mês)</div>
+      <div class="ct">Leads Meta por campanha · planilha × HubSpot</div><div class="cs">Planilha (aba META ADS, 01–26/11) × HubSpot (ATF - LEAD POR ANÚNCIO, mês)</div>
       <div class="tw"><table>
         <thead><tr><th>Campanha</th><th class="r">Planilha</th><th class="r">HubSpot</th><th class="r">Diferença</th></tr></thead>
-        <tbody><tr><td><b>Simulador</b></td><td class="r">265</td><td class="r">257</td><td class="r" style="color:var(--amber)">-8</td></tr><tr><td><b>Renave Brasil</b></td><td class="r">132</td><td class="r">134</td><td class="r" style="color:var(--t3)">+2</td></tr><tr><td><b>Autoconf Pro</b></td><td class="r">69</td><td class="r">76</td><td class="r" style="color:var(--amber)">+7</td></tr><tr><td><b>Agente de IA</b></td><td class="r">57</td><td class="r">56</td><td class="r" style="color:var(--t3)">-1</td></tr><tr><td><b>Autoconf Pay</b></td><td class="r">20</td><td class="r">21</td><td class="r" style="color:var(--t3)">+1</td></tr><tr><td><b>Artes</b></td><td class="r">11</td><td class="r">8</td><td class="r" style="color:var(--t3)">-3</td></tr><tr><td><b>Loja de Motos</b></td><td class="r">10</td><td class="r">8</td><td class="r" style="color:var(--t3)">-2</td></tr><tr><td><b>Black Friday 2026</b></td><td class="r">6</td><td class="r">9</td><td class="r" style="color:var(--t3)">+3</td></tr><tr><td style="color:var(--t2)">Campanhas novas sem nome e teste GB_DDU</td><td class="r">—</td><td class="r">13</td><td class="r">—</td></tr></tbody>
-        <tfoot><tr><td>Total</td><td class="r">570</td><td class="r">582</td><td class="r">—</td></tr></tfoot>
+        <tbody><tr><td><b>Simulador</b></td><td class="r">318</td><td class="r">308</td><td class="r" style="color:var(--amber)">-10</td></tr><tr><td><b>Renave Brasil</b></td><td class="r">144</td><td class="r">146</td><td class="r" style="color:var(--t3)">+2</td></tr><tr><td><b>Autoconf Pro</b></td><td class="r">83</td><td class="r">93</td><td class="r" style="color:var(--amber)">+10</td></tr><tr><td><b>Agente de IA</b></td><td class="r">64</td><td class="r">65</td><td class="r" style="color:var(--t3)">+1</td></tr><tr><td><b>Autoconf Pay</b></td><td class="r">26</td><td class="r">26</td><td class="r" style="color:var(--t3)">0</td></tr><tr><td><b>Artes</b></td><td class="r">14</td><td class="r">9</td><td class="r" style="color:var(--amber)">-5</td></tr><tr><td><b>Loja de Motos</b></td><td class="r">10</td><td class="r">8</td><td class="r" style="color:var(--t3)">-2</td></tr><tr><td><b>Black Friday 2026</b></td><td class="r">10</td><td class="r">14</td><td class="r" style="color:var(--amber)">+4</td></tr><tr><td style="color:var(--t2)">Campanhas novas, Captação decisores e testes GB_DDU</td><td class="r">—</td><td class="r">21</td><td class="r">—</td></tr></tbody>
+        <tfoot><tr><td>Total</td><td class="r">570</td><td class="r">690</td><td class="r">—</td></tr></tfoot>
       </table></div>
-      <div class="note">A planilha agrupa Artes, Artes 02 e Artes Renave em “Artes”. A campanha Black Friday aparece na planilha só a partir de 19/11; no HubSpot já tem leads desde o início do mês. Autoconf Pro tem 7 leads a mais no HubSpot e Simulador 8 a menos.</div>
+      <div class="note">A planilha agrupa Artes, Artes 02 e Artes Renave em “Artes”. A campanha Black Friday aparece na planilha só a partir de 19/11; no HubSpot já tem leads desde o início do mês. Autoconf Pro tem 10 leads a mais no HubSpot e Simulador 10 a menos.</div>
     </div>
     <div class="card">
-      <div class="ct">Orgânico detalhado · novembro</div><div class="cs">Aba ORG · 76 leads até 22/11</div>
+      <div class="ct">Orgânico detalhado · novembro</div><div class="cs">Aba ORG · 86 leads até 26/11</div>
       <div class="tw"><table>
         <thead><tr><th>Origem</th><th class="r">Leads</th><th class="r">% do orgânico</th></tr></thead>
-        <tbody><tr><td>Popup BlackConf</td><td class="r">28</td><td class="r">37%</td></tr><tr><td>Google (termo não informado)</td><td class="r">12</td><td class="r">16%</td></tr><tr><td>Lead Chatbot</td><td class="r">12</td><td class="r">16%</td></tr><tr><td>Live Instagram</td><td class="r">10</td><td class="r">13%</td></tr><tr><td>Popup RENAVE</td><td class="r">5</td><td class="r">7%</td></tr><tr><td>Página de planos</td><td class="r">4</td><td class="r">5%</td></tr><tr><td>Página de contato</td><td class="r">2</td><td class="r">3%</td></tr><tr><td>Bing</td><td class="r">2</td><td class="r">3%</td></tr><tr><td>E-mail</td><td class="r">1</td><td class="r">1%</td></tr></tbody>
+        <tbody><tr><td>Popup BlackConf</td><td class="r">36</td><td class="r">47%</td></tr><tr><td>Google (termo não informado)</td><td class="r">14</td><td class="r">18%</td></tr><tr><td>Lead Chatbot</td><td class="r">12</td><td class="r">16%</td></tr><tr><td>Live Instagram</td><td class="r">10</td><td class="r">13%</td></tr><tr><td>Popup RENAVE</td><td class="r">5</td><td class="r">7%</td></tr><tr><td>Página de planos</td><td class="r">4</td><td class="r">5%</td></tr><tr><td>Página de contato</td><td class="r">2</td><td class="r">3%</td></tr><tr><td>Bing</td><td class="r">2</td><td class="r">3%</td></tr><tr><td>E-mail</td><td class="r">1</td><td class="r">1%</td></tr></tbody>
       </table></div>
     </div>
   </div>
 
   <div class="g3">
     <div class="card">
-      <div class="ct">Social · novembro</div><div class="cs">Aba SOCIAL · 30 leads</div>
-      <table><tr><td>Manychat · seguidor do Instagram</td><td class="r">15</td></tr><tr><td>Instagram</td><td class="r">9</td></tr><tr><td>Facebook</td><td class="r">5</td></tr><tr><td>linktr.ee</td><td class="r">1</td></tr></table>
+      <div class="ct">Social · novembro</div><div class="cs">Aba SOCIAL · 34 leads</div>
+      <table><tr><td>Manychat · seguidor do Instagram</td><td class="r">16</td></tr><tr><td>Instagram</td><td class="r">11</td></tr><tr><td>Facebook</td><td class="r">6</td></tr><tr><td>linktr.ee</td><td class="r">1</td></tr></table>
     </div>
     <div class="card">
-      <div class="ct">Indicação cadastrada por SDR</div><div class="cs">Aba INDICAÇÃO - CADASTRO · 17 leads</div>
-      <table><tr><td>Bruno</td><td class="r">4</td></tr><tr><td>Leonardo</td><td class="r">4</td></tr><tr><td>Samuel</td><td class="r">4</td></tr><tr><td>Pâmela</td><td class="r">3</td></tr><tr><td>Otavio</td><td class="r">2</td></tr></table>
+      <div class="ct">Indicação cadastrada por SDR</div><div class="cs">Aba INDICAÇÃO - CADASTRO · 20 leads</div>
+      <table><tr><td>Bruno</td><td class="r">5</td></tr><tr><td>Leonardo</td><td class="r">5</td></tr><tr><td>Samuel</td><td class="r">4</td></tr><tr><td>Pâmela</td><td class="r">3</td></tr><tr><td>Otavio</td><td class="r">3</td></tr></table>
     </div>
     <div class="card">
       <div class="ct">Outros canais · novembro</div><div class="cs">Abas WHATSAPP, REFERÊNCIA, BLOG, INSTA RODRIGO e WEBINAR</div>
       <table>
-        <tr><td>WhatsApp (integração)</td><td class="r">36</td></tr>
-        <tr><td>Referência (senaveiculos, ManyChat, chatgpt)</td><td class="r">3</td></tr>
+        <tr><td>WhatsApp (integração)</td><td class="r">50</td></tr>
+        <tr><td>Referência (chatgpt, senaveiculos, ManyChat, isidoro)</td><td class="r">6</td></tr>
         <tr><td>Blog (como avaliar carro usado)</td><td class="r">1</td></tr>
         <tr><td>Insta Rodrigo (Radar Automotivo)</td><td class="r">1</td></tr>
         <tr><td>Webinar</td><td class="r">0</td></tr>
@@ -527,7 +537,7 @@ footer{max-width:1360px;margin:0 auto;padding:10px 24px 30px;font-size:11px;colo
   </div>
 </section>
 </main>
-<footer>Os números vêm do painel HubSpot [ATF] MARKETING AUTOCONF (a aba Campanhas usa os relatórios de leads e de reuniões e vendas por anúncio), lidos em 23/11/2026. Google Ads, a tabela por fonte, o comparativo com outubro e as séries mensais vêm de consulta ao CRM. Investimento, CPL e ROAS vêm da planilha INBOUND GERAL (organizado), que também alimenta a aba Planilha. As taxas são divisões simples entre widgets do painel. Funil pré-vendas, leads por dia, Q4, leads por fonte e reuniões por SDR vêm de consulta direta ao CRM com a mesma regra dos widgets.</footer>
+<footer>Os números vêm do painel HubSpot [ATF] MARKETING AUTOCONF (a aba Campanhas usa os relatórios de leads e de reuniões e vendas por anúncio), lidos em 27/11/2026. Google Ads, a tabela por fonte, o comparativo com outubro e as séries mensais vêm de consulta ao CRM. Investimento, CPL e ROAS vêm da planilha INBOUND GERAL (organizado), que também alimenta a aba Planilha. As taxas são divisões simples entre widgets do painel. Funil pré-vendas, leads por dia, Q4, leads por fonte e reuniões por SDR vêm de consulta direta ao CRM com a mesma regra dos widgets.</footer>
 
 <script>
 const brl=(v,d=2)=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
@@ -535,16 +545,16 @@ const pct=(a,b)=>b?(a/b*100).toFixed(1).replace('.',',')+'%':'—';
 const el=(t,h)=>{const e=document.createElement(t);e.innerHTML=h;return e};
 
 // SDRs - leads parados (abertos)
-const PAR=[["Bruno Ianai", 1, 30, 11, 9, 13, 49, 41, 0], ["João Gonçalves", 0, 0, 0, 0, 0, 0, 98, 1], ["Leonardo Maldaner", 0, 26, 0, 13, 3, 8, 8, 0], ["Otavio Amaral Neto", 12, 0, 2, 0, 3, 2, 2, 0], ["Samuel Prevedello", 0, 10, 4, 2, 5, 27, 3, 0], ["Pâmela Souza", 0, 19, 2, 7, 3, 5, 5, 1], ["Silvio Junior", 0, 3, 0, 3, 1, 1, 0, 0], ["Lana Caroline", 0, 0, 0, 0, 0, 0, 75, 2], ["Leonardo Silva", 7, 7, 2, 2, 0, 0, 3, 0], ["Sem SDR", 0, 0, 0, 0, 0, 0, 25, 0], ["Outros", 0, 0, 0, 0, 0, 0, 8, 1]];
+const PAR=[["Bruno Ianai", 0, 5, 3, 24, 1, 69, 44, 0], ["João Gonçalves", 0, 0, 0, 0, 0, 0, 85, 1], ["Leonardo Maldaner", 0, 2, 4, 0, 1, 2, 9, 0], ["Otavio Amaral Neto", 0, 2, 2, 1, 0, 1, 2, 0], ["Samuel Prevedello", 0, 6, 7, 3, 0, 14, 5, 0], ["Pâmela Souza", 0, 1, 2, 2, 1, 5, 3, 0], ["Silvio Junior", 0, 3, 0, 3, 1, 1, 0, 0], ["Lana Caroline", 0, 0, 0, 0, 0, 0, 75, 2], ["Leonardo Silva", 0, 1, 4, 3, 0, 9, 4, 0], ["Sem SDR", 0, 0, 0, 0, 0, 0, 25, 0], ["Outros", 0, 0, 0, 0, 0, 0, 8, 1]];
 PAR.forEach(r=>{const tot=r.slice(1).reduce((a,b)=>a+b,0);document.getElementById('tPar').append(el('tr',`<td>${r[0]}</td>${r.slice(1).map(v=>`<td class="r">${v}</td>`).join('')}<td class="r"><b>${tot}</b></td>`))});
-document.getElementById('fPar').append(el('tr','<td>Total</td><td class="r">20</td><td class="r">95</td><td class="r">21</td><td class="r">36</td><td class="r">28</td><td class="r">92</td><td class="r">268</td><td class="r">5</td><td class="r">565</td>'));
+document.getElementById('fPar').append(el('tr','<td>Total</td><td class="r">0</td><td class="r">20</td><td class="r">22</td><td class="r">36</td><td class="r">4</td><td class="r">101</td><td class="r">260</td><td class="r">4</td><td class="r">447</td>'));
 
 // Anúncios (painel): [anúncio, campanha, público, vendas, mrr, setup, reuniões]
-const ADS=[["Anúncio …600740", "Artes", "Gerente Concessionária", 1, 399, 0, 0], ["Anúncio …670750", "Artes", "Loja de Veículos", 0, 0, 0, 1], ["Anúncio …499220", "Agente de IA", "Loja de Veículos", 0, 0, 0, 1], ["AN76 · Vídeo Agente de IA …126980", "Agente de IA", "Vendedor de Carros", 0, 0, 0, 1], ["AN16 · Vídeo Simulador …453960", "Simulador", "Loja de Veículos", 0, 0, 0, 4], ["AN28 · Vídeo Simulador …692840", "Simulador", "Loja de Veículos", 8, 5790, 499, 22], ["Anúncio …483870", "Simulador", "Vendedor de Automóveis", 0, 0, 0, 3], ["Anúncio …141390", "Autoconf Pro", "Loja de Veículos", 0, 0, 0, 1], ["AN73 · Vídeo Autoconf Pro …141380", "Autoconf Pro", "Vendedor de Automóveis", 1, 599, 0, 6], ["AN73 · Vídeo Autoconf Pro …093950", "Autoconf Pro", "Gerente Concessionária", 2, 1297, 0, 2], ["Anúncio …012110", "Loja de Motos", "Loja de Motos", 0, 0, 0, 1], ["Anúncio …703520", "Renave Brasil", "Vendedor de Carros", 1, 499, 0, 1], ["AN65 · Vídeo RENAVE …425820", "Renave Brasil", "Gerente Concessionária", 0, 0, 0, 6], ["Anúncio …830750", "Renave Brasil", "Gerente Concessionária", 5, 2994, 749, 21], ["Anúncio …830760", "Renave Brasil", "Gerente Concessionária", 1, 0, 0, 0], ["Anúncio …189610", "Autoconf Pay", "Loja de Veículos", 0, 0, 0, 1], ["AN121 · Arte Autoconf Pay …189630", "Autoconf Pay", "Vendedor de Automóveis", 1, 499, 0, 1], ["Anúncio …484560", "Black Friday 2026", "Engajamento Instagram 365D", 1, 849, 0, 2], ["Anúncio …484610", "Black Friday 2026", "Formulário aberto 90D", 0, 0, 0, 1], ["Anúncio …292130", "GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", 0, 0, 0, 2], ["Anúncio …292170", "GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", 1, 849, 0, 1], ["Anúncio …129310", "[16-10-26] Captação principal", "00_IG_FORMS_PERNSONALIZADO - Vendedor", 0, 0, 0, 1], ["Anúncio …692600", "Simulador", "Vendedor de Carros", 0, 0, 0, 1], ["Anúncio …740260", "Loja de Motos", "Loja de Motos", 0, 0, 0, 1], ["Anúncio …159450", "Webinar e Webinar Renave", "Vendedor de Carros", 1, 849, 0, 1], ["Anúncio …263080", "Webinar e Webinar Renave", "Vendedor de Carros", 1, 849, 0, 1], ["Anúncio …346930", "Outras (campanhas antigas)", "GB_COEF · 01_IG_Q_MIX_ENVOLVIMENTO", 0, 0, 0, 2], ["Anúncio …346790", "Outras (campanhas antigas)", "GB_COEF · 01_IG_Q_MIX_ENVOLVIMENTO", 1, 499, 0, 2], ["Anúncio …258840", "Outras (campanhas antigas)", "GB_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", 1, 499, 0, 1], ["Anúncio …442600", "Outras (campanhas antigas)", "MONTRE · RmktVideoView75 [Ad31_Reels]", 0, 0, 0, 1], ["Anúncio …046890", "Outras (campanhas antigas)", "RB_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", 0, 0, 0, 1], ["Anúncio …291400", "Artes", "Gerente Concessionária", 1, 399, 0, 0], ["Anúncio …759060", "Webinar e Webinar Renave", "Vendedor de Carros", 1, 1600, 0, 0], ["Anúncio …288730", "Outras (campanhas antigas)", "TA_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", 1, 499, 0, 0]];
+const ADS=[["Anúncio …600740", "Artes", "Gerente Concessionária", 1, 399, 0, 0], ["Anúncio …670750", "Artes", "Loja de Veículos", 0, 0, 0, 1], ["Anúncio …499220", "Agente de IA", "Loja de Veículos", 0, 0, 0, 1], ["AN76 · Vídeo Agente de IA …126980", "Agente de IA", "Vendedor de Carros", 0, 0, 0, 1], ["AN16 · Vídeo Simulador …453960", "Simulador", "Loja de Veículos", 0, 0, 0, 6], ["AN28 · Vídeo Simulador …692840", "Simulador", "Loja de Veículos", 11, 7887, 1497, 31], ["Anúncio …483870", "Simulador", "Vendedor de Automóveis", 0, 0, 0, 3], ["Anúncio …141390", "Autoconf Pro", "Loja de Veículos", 0, 0, 0, 4], ["AN73 · Vídeo Autoconf Pro …141380", "Autoconf Pro", "Vendedor de Automóveis", 2, 999, 0, 9], ["AN73 · Vídeo Autoconf Pro …093950", "Autoconf Pro", "Gerente Concessionária", 2, 1297, 0, 2], ["Anúncio …012110", "Loja de Motos", "Loja de Motos", 0, 0, 0, 1], ["AN65 · Vídeo RENAVE …426010", "Renave Brasil", "Vendedor de Carros", 0, 0, 0, 1], ["Anúncio …703520", "Renave Brasil", "Vendedor de Carros", 1, 499, 0, 1], ["AN65 · Vídeo RENAVE …425820", "Renave Brasil", "Gerente Concessionária", 0, 0, 0, 6], ["Anúncio …425830", "Renave Brasil", "Gerente Concessionária", 1, 399, 0, 0], ["Anúncio …830750", "Renave Brasil", "Gerente Concessionária", 5, 2994, 749, 24], ["Anúncio …830760", "Renave Brasil", "Gerente Concessionária", 1, 0, 0, 0], ["Anúncio …189610", "Autoconf Pay", "Loja de Veículos", 0, 0, 0, 1], ["AN121 · Arte Autoconf Pay …189630", "Autoconf Pay", "Vendedor de Automóveis", 1, 499, 0, 1], ["Anúncio …484560", "Black Friday 2026", "Engajamento Instagram 365D", 2, 1348, 246, 3], ["Anúncio …484610", "Black Friday 2026", "Formulário aberto 90D", 0, 0, 0, 3], ["Anúncio …427590", "[30-10-26] Captação decisores", "03_BASE QUENTE - Listas, Consignação e DLPL", 0, 0, 0, 1], ["Anúncio …428370", "[30-10-26] Captação decisores", "03_BASE QUENTE - Listas, Consignação e DLPL", 0, 0, 0, 1], ["Anúncio …292130", "GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", 0, 0, 0, 2], ["Anúncio …292170", "GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", 1, 849, 0, 1], ["Anúncio …993730", "GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", 1, 499, 246, 1], ["Anúncio …209610", "GB_DDU · teste LAL clientes", "02_AUTO_F_LAL_1", 0, 0, 0, 1], ["Anúncio …559400", "GB_DDU · teste LAL clientes", "02_AUTO_F_LAL_2", 1, 998, 0, 1], ["Anúncio …129310", "[16-10-26] Captação principal", "00_IG_FORMS_PERNSONALIZADO - Vendedor", 0, 0, 0, 1], ["Anúncio …291400", "Artes", "Gerente Concessionária", 2, 898, 0, 2], ["Anúncio …692600", "Simulador", "Vendedor de Carros", 0, 0, 0, 1], ["Anúncio …740260", "Loja de Motos", "Loja de Motos", 0, 0, 0, 1], ["Anúncio …759060", "Webinar e Webinar Renave", "Vendedor de Carros", 1, 1600, 0, 1], ["Anúncio …159450", "Webinar e Webinar Renave", "Vendedor de Carros", 1, 849, 0, 1], ["Anúncio …263080", "Webinar e Webinar Renave", "Vendedor de Carros", 1, 849, 0, 1], ["Anúncio …346930", "Outras (campanhas antigas)", "GB_COEF · 01_IG_Q_MIX_ENVOLVIMENTO", 1, 499, 246, 2], ["Anúncio …346790", "Outras (campanhas antigas)", "GB_COEF · 01_IG_Q_MIX_ENVOLVIMENTO", 1, 499, 0, 2], ["Anúncio …456760", "Outras (campanhas antigas)", "GB_COEF · 01_IG_Q_MIX_ENVOLVIMENTO", 0, 0, 0, 1], ["Anúncio …258840", "Outras (campanhas antigas)", "GB_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", 1, 499, 0, 1], ["Anúncio …442600", "Outras (campanhas antigas)", "MONTRE · RmktVideoView75 [Ad31_Reels]", 0, 0, 0, 1], ["Anúncio …046890", "Outras (campanhas antigas)", "RB_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", 0, 0, 0, 1], ["Anúncio …374590", "Webinar e Webinar Renave", "Loja de Veículos", 1, 468, 0, 0], ["Anúncio …022870", "Webinar e Webinar Renave", "Vendedor de Automóveis", 1, 468, 0, 0], ["Anúncio …288730", "Outras (campanhas antigas)", "TA_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", 1, 499, 0, 0]];
 ADS.slice().sort((a,b)=>b[3]-a[3]||b[6]-a[6]||b[4]-a[4]).forEach(r=>document.getElementById('tAds').append(el('tr',`<td>${r[0]}</td><td style="color:var(--t2)">${r[1]}</td><td style="color:var(--t2)">${r[2]}</td><td class="r">${r[6]}</td><td class="r">${r[3]?'<b style="color:var(--green)">'+r[3]+'</b>':'0'}</td><td class="r">${brl(r[4])}</td>`)));
 ADS.filter(r=>r[3]).sort((a,b)=>b[4]-a[4]).forEach(r=>document.getElementById('tVendAd').append(el('tr',`<td>${r[0]}</td><td style="color:var(--t2)">${r[1]}</td><td style="color:var(--t2)">${r[2]}</td><td class="r"><b>${r[3]}</b></td><td class="r">${brl(r[4])}</td><td class="r">${brl(r[5])}</td>`)));
 
-const LEADS={"Simulador": 257, "Renave Brasil": 134, "Autoconf Pro": 76, "Agente de IA": 56, "Autoconf Pay": 21, "Black Friday 2026": 9, "Artes": 8, "Loja de Motos": 8, "Campanhas novas (nome não retornado)": 8, "GB_DDU · teste Advantage+": 5};
+const LEADS={"Simulador": 308, "Renave Brasil": 146, "Autoconf Pro": 93, "Agente de IA": 65, "Autoconf Pay": 26, "Black Friday 2026": 14, "Artes": 9, "Campanhas novas (nome não retornado)": 9, "Loja de Motos": 8, "GB_DDU · teste Advantage+": 7, "GB_DDU · teste LAL clientes": 3, "[30-10-26] Captação decisores": 2};
 const camp={};ADS.forEach(r=>{const c=camp[r[1]]||(camp[r[1]]={v:0,m:0,re:0});c.v+=r[3];c.m+=r[4];c.re+=r[6];});
 Object.keys(camp).sort((a,b)=>(LEADS[b]||0)-(LEADS[a]||0)||camp[b].v-camp[a].v).forEach(k=>{const c=camp[k],l=LEADS[k];document.getElementById('tCamp').append(el('tr',`<td><b>${k}</b></td><td class="r">${l??'—'}</td><td class="r">${c.re}</td><td class="r">${l?pct(c.re,l):'—'}</td><td class="r">${c.v}</td><td class="r">${c.re&&c.v<=c.re?pct(c.v,c.re):'—'}</td><td class="r">${brl(c.m)}</td>`))});
 
@@ -555,12 +565,12 @@ const charts={};
 function build(id){if(charts[id])return;const D={
  planilha:()=>{
   const pm=["Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov*"];
-  new Chart(cPlFontes,{type:'bar',data:{labels:pm,datasets:[{label:"Meta Ads",data:[489, 416, 787, 989, 992, 890, 739, 699, 816, 570],backgroundColor:'#4d9fff'},{label:"WhatsApp",data:[0, 0, 0, 46, 112, 0, 69, 76, 79, 36],backgroundColor:'#25D366'},{label:"Google Ads",data:[20, 18, 18, 50, 31, 153, 72, 41, 24, 23],backgroundColor:'#ffb830'},{label:"Orgânico",data:[57, 44, 51, 35, 70, 83, 56, 67, 79, 76],backgroundColor:'#00e5a0'},{label:"Blog",data:[5, 4, 1, 7, 3, 5, 6, 8, 5, 1],backgroundColor:'#a78bfa'},{label:"Social",data:[13, 8, 8, 27, 38, 83, 115, 70, 31, 30],backgroundColor:'#307FE2'},{label:"Referência",data:[5, 6, 4, 8, 8, 6, 8, 7, 4, 3],backgroundColor:'#06b6d4'},{label:"Indicação (cadastro + e-mail)",data:[0, 0, 9, 16, 5, 22, 24, 30, 34, 17],backgroundColor:'#f59e0b'},{label:"Insta Rodrigo",data:[0, 0, 0, 0, 33, 2, 0, 2, 2, 1],backgroundColor:'#ef4444'},{label:"Webinar",data:[0, 0, 0, 0, 0, 119, 0, 4, 8, 0],backgroundColor:'#9f7aea'},{label:"DLPL",data:[0, 0, 1, 1, 1, 0, 0, 0, 0, 0],backgroundColor:'#5b6374'}]},options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:{...tip,mode:'index'}},scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,grid:{color:gc},beginAtZero:true}}}});
+  new Chart(cPlFontes,{type:'bar',data:{labels:pm,datasets:[{label:"Meta Ads",data:[489, 416, 787, 989, 992, 890, 739, 699, 816, 669],backgroundColor:'#4d9fff'},{label:"WhatsApp",data:[0, 0, 0, 46, 112, 0, 69, 76, 79, 50],backgroundColor:'#25D366'},{label:"Google Ads",data:[20, 18, 18, 50, 31, 153, 72, 41, 24, 27],backgroundColor:'#ffb830'},{label:"Orgânico",data:[57, 44, 51, 35, 70, 83, 56, 67, 79, 86],backgroundColor:'#00e5a0'},{label:"Blog",data:[5, 4, 1, 7, 3, 5, 6, 8, 5, 1],backgroundColor:'#a78bfa'},{label:"Social",data:[13, 8, 8, 27, 38, 83, 115, 70, 31, 34],backgroundColor:'#307FE2'},{label:"Referência",data:[5, 6, 4, 8, 8, 6, 8, 7, 4, 6],backgroundColor:'#06b6d4'},{label:"Indicação (cadastro + e-mail)",data:[0, 0, 9, 16, 5, 22, 24, 30, 34, 20],backgroundColor:'#f59e0b'},{label:"Insta Rodrigo",data:[0, 0, 0, 0, 33, 2, 0, 2, 2, 1],backgroundColor:'#ef4444'},{label:"Webinar",data:[0, 0, 0, 0, 0, 119, 0, 4, 8, 0],backgroundColor:'#9f7aea'},{label:"DLPL",data:[0, 0, 1, 1, 1, 0, 0, 0, 0, 0],backgroundColor:'#5b6374'}]},options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:{...tip,mode:'index'}},scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,grid:{color:gc},beginAtZero:true}}}});
   new Chart(cPlCac,{data:{labels:["Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov*"],datasets:[
-   {type:'bar',label:'CAC (R$)',data:[1084.06, 462.47, 877.6, 530.13, 693.13, 283.56, 264.5, 280.74, 373.33, 366.68],backgroundColor:'rgba(167,139,250,.7)',borderRadius:4,yAxisID:'y'},
-   {type:'line',label:'Lead → contrato (%)',data:[2.5, 7.1, 2.3, 3.8, 2.6, 5.9, 8.3, 8.2, 7.0, 7.4],borderColor:'#00e5a0',backgroundColor:'#00e5a0',tension:.3,pointRadius:3,yAxisID:'y1'}]},
+   {type:'bar',label:'CAC (R$)',data:[1084.06, 462.47, 877.6, 530.13, 693.13, 283.56, 264.5, 280.74, 373.33, 360.19],backgroundColor:'rgba(167,139,250,.7)',borderRadius:4,yAxisID:'y'},
+   {type:'line',label:'Lead → contrato (%)',data:[2.5, 7.1, 2.3, 3.8, 2.6, 5.9, 8.3, 8.2, 7.0, 7.6],borderColor:'#00e5a0',backgroundColor:'#00e5a0',tension:.3,pointRadius:3,yAxisID:'y1'}]},
    options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:{...tip,callbacks:{label:c=>c.dataset.yAxisID==='y1'?' '+c.parsed.y.toFixed(1).replace('.',',')+'%':' CAC '+brl(c.parsed.y,0)}}},scales:{x:{grid:{display:false}},y:{grid:{color:gc},beginAtZero:true,ticks:{callback:v=>'R$ '+v}},y1:{position:'right',grid:{display:false},beginAtZero:true,ticks:{callback:v=>v+'%'}}}}});
-  const inv=[931.22, 812.94, 621.38, 785.94, 732.37, 603.69, 730.28, 893.62, 770.66, 727.6, 830.23, 720.17, 688.69, 695.42, 847.72, 838.03, 759.73, 681.97, 752.16, 762.88, 678.04, 913.78],ld=[37, 35, 26, 23, 30, 11, 33, 24, 23, 27, 22, 23, 13, 31, 28, 29, 28, 18, 19, 34, 21, 35];
+  const inv=[931.22, 812.94, 621.38, 785.94, 732.37, 603.69, 730.28, 893.62, 770.66, 727.6, 830.23, 720.17, 688.69, 695.42, 847.72, 838.03, 759.73, 681.97, 752.16, 762.88, 678.04, 913.78, 772.65, 764.74, 756.99, 721.77],ld=[37, 35, 26, 23, 30, 11, 33, 24, 23, 27, 22, 23, 13, 31, 28, 29, 28, 18, 19, 34, 21, 35, 22, 26, 28, 23];
   const cpl=inv.map((v,i)=>+(v/ld[i]).toFixed(2));
   new Chart(cPlDia,{data:{labels:ld.map((_,i)=>String(i+1).padStart(2,'0')+'/11'),datasets:[
    {type:'bar',label:'Investimento Meta (R$)',data:inv,backgroundColor:'rgba(77,159,255,.6)',borderRadius:3,yAxisID:'y'},
@@ -569,52 +579,52 @@ function build(id){if(charts[id])return;const D={
    options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:{...tip,mode:'index',intersect:false,callbacks:{label:c=>c.dataset.label.startsWith('Leads')?' '+c.parsed.y+' leads':' '+c.dataset.label.split(' (')[0]+' '+brl(c.parsed.y)}}},scales:{x:{grid:{display:false},ticks:{maxRotation:0,autoSkip:true}},y:{grid:{color:gc},beginAtZero:true,ticks:{callback:v=>'R$ '+v}},y1:{position:'right',grid:{display:false},beginAtZero:true}}}});
  },
  growth:()=>{
-  const dias=[38, 42, 36, 35, 39, 17, 37, 27, 34, 45, 36, 33, 27, 38, 34, 41, 43, 34, 29, 37, 24, 36];
+  const dias=[38, 42, 36, 35, 39, 17, 37, 27, 34, 45, 36, 33, 27, 37, 34, 41, 43, 34, 29, 37, 24, 36, 31, 36, 37, 34];
   new Chart(cDia,{type:'line',data:{labels:dias.map((_,i)=>String(i+1).padStart(2,'0')+'/11'),datasets:[{data:dias,borderColor:'#4d9fff',backgroundColor:'rgba(77,159,255,.12)',fill:true,tension:.35,pointRadius:2,borderWidth:2}]},options:{maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{...tip,callbacks:{label:c=>' '+c.parsed.y+' leads'}}},scales:{x:{grid:{display:false},ticks:{maxRotation:0,autoSkip:true}},y:{grid:{color:gc},beginAtZero:true}}}});
-  new Chart(cQ,{type:'bar',data:{labels:['Q1','Q2','Q3','Q4 (out+nov)'],datasets:[{data:[1520,2630,3360,1854],backgroundColor:['#4d9fff','#4d9fff','#4d9fff','rgba(77,159,255,.45)'],borderRadius:6}]},options:{maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{...tip,callbacks:{label:c=>' '+c.parsed.y.toLocaleString('pt-BR')+' leads'}}},scales:{x:{grid:{display:false}},y:{grid:{color:gc},beginAtZero:true}}}});
-  new Chart(cMot,{type:'doughnut',data:{labels:["Fora do ICP (72)", "Não é do ramo (66)", "Funcionalidade (31)", "Quer comprar veículo (6)"],datasets:[{data:[72, 66, 31, 6],backgroundColor:['#ef4444','#9f7aea','#f59e0b','#06b6d4'],borderWidth:0}]},options:{maintainAspectRatio:false,cutout:'58%',plugins:{legend:{position:'right',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:{...tip,callbacks:{label:c=>' '+c.parsed+' ('+pct(c.parsed,175)+')'}}}}});
-  new Chart(cSdr,{type:'bar',data:{labels:['Bruno Ianai','Leonardo Maldaner','Samuel Prevedello','Pâmela Souza','Otavio Amaral'],datasets:[{data:[43, 37, 31, 21, 19],backgroundColor:'rgba(167,139,250,.6)',borderColor:'#a78bfa',borderWidth:1,borderRadius:5}]},options:{indexAxis:'y',maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{...tip,callbacks:{label:c=>' '+c.parsed.x+' reuniões'}}},scales:{x:{grid:{color:gc},beginAtZero:true},y:{grid:{display:false},ticks:{color:'#c3c9d4'}}}}});
+  new Chart(cQ,{type:'bar',data:{labels:['Q1','Q2','Q3','Q4 (out+nov)'],datasets:[{data:[1520,2630,3360,1991],backgroundColor:['#4d9fff','#4d9fff','#4d9fff','rgba(77,159,255,.45)'],borderRadius:6}]},options:{maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{...tip,callbacks:{label:c=>' '+c.parsed.y.toLocaleString('pt-BR')+' leads'}}},scales:{x:{grid:{display:false}},y:{grid:{color:gc},beginAtZero:true}}}});
+  new Chart(cMot,{type:'doughnut',data:{labels:["Fora do ICP (106)", "Não é do ramo (91)", "Funcionalidade (46)", "Quer comprar veículo (6)"],datasets:[{data:[106, 91, 46, 6],backgroundColor:['#ef4444','#9f7aea','#f59e0b','#06b6d4'],borderWidth:0}]},options:{maintainAspectRatio:false,cutout:'58%',plugins:{legend:{position:'right',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:{...tip,callbacks:{label:c=>' '+c.parsed+' ('+pct(c.parsed,249)+')'}}}}});
+  new Chart(cSdr,{type:'bar',data:{labels:['Bruno Ianai','Leonardo Maldaner','Samuel Prevedello','Pâmela Souza','Otavio Amaral'],datasets:[{data:[55, 49, 37, 26, 19],backgroundColor:'rgba(167,139,250,.6)',borderColor:'#a78bfa',borderWidth:1,borderRadius:5}]},options:{indexAxis:'y',maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{...tip,callbacks:{label:c=>' '+c.parsed.x+' reuniões'}}},scales:{x:{grid:{color:gc},beginAtZero:true},y:{grid:{display:false},ticks:{color:'#c3c9d4'}}}}});
 
   const ml=['Mai','Jun','Jul','Ago','Set','Out','Nov*'];
   new Chart(cMesLeads,{type:'bar',data:{labels:ml,datasets:[
-   {label:'Meta (social pago)',data:[722,835,806,718,692,807,564],backgroundColor:'#4d9fff'},
-   {label:'Google (pesquisa paga)',data:[16,16,38,44,39,19,23],backgroundColor:'#ffb830'},
-   {label:'Off-line',data:[108,99,124,131,137,130,59],backgroundColor:'#5b6374'},
-   {label:'Orgânico e demais',data:[88,135,303,192,150,136,120],backgroundColor:'#00e5a0'}]},
+   {label:'Meta (social pago)',data:[722,835,806,718,692,807,662],backgroundColor:'#4d9fff'},
+   {label:'Google (pesquisa paga)',data:[16,16,38,44,39,19,29],backgroundColor:'#ffb830'},
+   {label:'Off-line',data:[108,99,124,131,137,130,80],backgroundColor:'#5b6374'},
+   {label:'Orgânico e demais',data:[88,135,303,192,150,136,137],backgroundColor:'#00e5a0'}]},
    options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:tip},scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,grid:{color:gc},beginAtZero:true}}}});
   const mf=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov*'];
   new Chart(cMesFunil,{type:'bar',data:{labels:mf,datasets:[
-   {label:'Reuniões realizadas',data:[108,71,98,90,172,156,238,277,245,242,155],backgroundColor:'rgba(167,139,250,.75)',borderRadius:4},
-   {label:'Vendas totais',data:[42,38,47,31,56,40,99,124,119,119,68],backgroundColor:'rgba(0,229,160,.8)',borderRadius:4}]},
+   {label:'Reuniões realizadas',data:[108,71,98,90,172,156,238,277,245,242,195],backgroundColor:'rgba(167,139,250,.75)',borderRadius:4},
+   {label:'Vendas totais',data:[42,38,47,31,56,40,99,124,119,119,81],backgroundColor:'rgba(0,229,160,.8)',borderRadius:4}]},
    options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:tip},scales:{x:{grid:{display:false}},y:{grid:{color:gc},beginAtZero:true}}}});
  },
  vendas:()=>{
-  new Chart(cPipe,{type:'bar',data:{labels:['ATF - Inbound','Nenhum valor','ATF - Listas'],datasets:[{data:[38391.68,8139.99,3695],backgroundColor:['#00e5a0','#ff5a5a','#a78bfa'],borderRadius:5}]},options:{indexAxis:'y',maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{...tip,callbacks:{label:c=>' '+brl(c.parsed.x)}}},scales:{x:{grid:{color:gc},ticks:{callback:v=>'R$ '+(v/1000)+' mil'}},y:{grid:{display:false},ticks:{color:'#c3c9d4'}}}}});
+  new Chart(cPipe,{type:'bar',data:{labels:['ATF - Inbound','ATF - Vendas','ATF - Listas','ATF - Resgate','Nenhum valor'],datasets:[{data:[46881.68,5142.99,3695,3315,1900],backgroundColor:['#00e5a0','#4d9fff','#a78bfa','#ffb830','#ff5a5a'],borderRadius:5}]},options:{indexAxis:'y',maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{...tip,callbacks:{label:c=>' '+brl(c.parsed.x)}}},scales:{x:{grid:{color:gc},ticks:{callback:v=>'R$ '+(v/1000)+' mil'}},y:{grid:{display:false},ticks:{color:'#c3c9d4'}}}}});
 
   new Chart(cMesVendas,{data:{labels:['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov*'],datasets:[
-   {type:'bar',label:'Vendas totais',data:[42,38,47,31,56,40,99,124,119,119,68],backgroundColor:'rgba(0,229,160,.75)',borderRadius:4,yAxisID:'y'},
-   {type:'line',label:'MRR (R$)',data:[45941,44782,58218,39701,68113,48160,86715,109253,107236,100736,50227],borderColor:'#4d9fff',backgroundColor:'#4d9fff',tension:.3,pointRadius:3,yAxisID:'y1'}]},
+   {type:'bar',label:'Vendas totais',data:[42,38,47,31,56,40,99,124,119,119,81],backgroundColor:'rgba(0,229,160,.75)',borderRadius:4,yAxisID:'y'},
+   {type:'line',label:'MRR (R$)',data:[45941,44782,58218,39701,68113,48160,86715,109253,107236,100736,60935],borderColor:'#4d9fff',backgroundColor:'#4d9fff',tension:.3,pointRadius:3,yAxisID:'y1'}]},
    options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:{...tip,callbacks:{label:c=>c.dataset.yAxisID==='y1'?' MRR '+brl(c.parsed.y,0):' '+c.parsed.y+' vendas'}}},scales:{x:{grid:{display:false}},y:{grid:{color:gc},beginAtZero:true,position:'left'},y1:{grid:{display:false},beginAtZero:true,position:'right',ticks:{callback:v=>'R$ '+(v/1000)+' mil'}}}}});
  },
  ads:()=>{
   const k=Object.keys(LEADS);
   new Chart(cCamp,{type:'bar',data:{labels:k,datasets:[{data:k.map(x=>LEADS[x]),backgroundColor:'rgba(77,159,255,.6)',borderColor:'#4d9fff',borderWidth:1,borderRadius:5}]},options:{indexAxis:'y',maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{...tip,callbacks:{label:c=>' '+c.parsed.x+' leads'}}},scales:{x:{grid:{color:gc},beginAtZero:true},y:{grid:{display:false},ticks:{color:'#c3c9d4'}}}}});
-  new Chart(cFonte,{type:'doughnut',data:{labels:['Social pago (564)','Fontes off-line (59)','Tráfego direto (46)','Pesquisa orgânica (36)','Pesquisa paga (23)','Social orgânico (14)','Outras campanhas (12)','Referências (9)','Referências de IA (2)','Sem fonte (1)'],datasets:[{data:[564,59,46,36,23,14,12,9,2,1],backgroundColor:['#4d9fff','#5b6374','#a78bfa','#00e5a0','#ffb830','#307FE2','#06b6d4','#ef4444','#8b93a5','#3a3f4b'],borderWidth:0}]},options:{maintainAspectRatio:false,cutout:'58%',plugins:{legend:{position:'right',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:tip}}});
+  new Chart(cFonte,{type:'doughnut',data:{labels:['Social pago (662)','Fontes off-line (80)','Tráfego direto (52)','Pesquisa orgânica (42)','Pesquisa paga (29)','Social orgânico (15)','Outras campanhas (14)','Referências (10)','Referências de IA (4)'],datasets:[{data:[662,80,52,42,29,15,14,10,4],backgroundColor:['#4d9fff','#5b6374','#a78bfa','#00e5a0','#ffb830','#307FE2','#06b6d4','#ef4444','#8b93a5','#3a3f4b'],borderWidth:0}]},options:{maintainAspectRatio:false,cutout:'58%',plugins:{legend:{position:'right',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:tip}}});
 
   const am=['Jun','Jul','Ago','Set','Out','Nov*'];
   new Chart(cInv,{type:'bar',data:{labels:am,datasets:[
-   {label:'Meta',data:[18803,19155,19503,19651,23470,16779],backgroundColor:'#4d9fff'},
-   {label:'Google',data:[4764,3813,4303,3370,4903,3755],backgroundColor:'#ffb830'}]},
+   {label:'Meta',data:[18803,19155,19503,19651,23470,19795],backgroundColor:'#4d9fff'},
+   {label:'Google',data:[4764,3813,4303,3370,4903,4698],backgroundColor:'#ffb830'}]},
    options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:{...tip,callbacks:{label:c=>' '+c.dataset.label+' '+brl(c.parsed.y,0)}}},scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,grid:{color:gc},beginAtZero:true,ticks:{callback:v=>'R$ '+(v/1000)+' mil'}}}}});
   new Chart(cCplMes,{type:'line',data:{labels:am,datasets:[
-   {label:'CPL Meta',data:[18.95,21.52,26.39,28.11,28.76,29.44],borderColor:'#4d9fff',backgroundColor:'#4d9fff',tension:.3,pointRadius:3},
-   {label:'CPL Google',data:[153.67,24.92,59.76,82.20,204.29,146.19],borderColor:'#ffb830',backgroundColor:'#ffb830',tension:.3,pointRadius:3}]},
+   {label:'CPL Meta',data:[18.95,21.52,26.39,28.11,28.76,29.59],borderColor:'#4d9fff',backgroundColor:'#4d9fff',tension:.3,pointRadius:3},
+   {label:'CPL Google',data:[153.67,24.92,59.76,82.20,204.29,174.01],borderColor:'#ffb830',backgroundColor:'#ffb830',tension:.3,pointRadius:3}]},
    options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{color:'#8b93a5',boxWidth:10,usePointStyle:true}},tooltip:{...tip,callbacks:{label:c=>' '+c.dataset.label+' '+brl(c.parsed.y)}}},scales:{x:{grid:{display:false}},y:{grid:{color:gc},beginAtZero:true,ticks:{callback:v=>'R$ '+v}}}}});
 
  },
  campanhas:()=>{
   const NOMES={"120251301126980520": "AN76 · Vídeo Agente de IA", "120245838453960520": "AN16 · Vídeo Simulador", "120246985692840520": "AN28 · Vídeo Simulador", "120245838453940520": "AN16 · Vídeo Simulador", "120251158141380520": "AN73 · Vídeo Autoconf Pro", "120251158093950520": "AN73 · Vídeo Autoconf Pro", "120250887425820520": "AN65 · Vídeo RENAVE", "120250887426010520": "AN65 · Vídeo RENAVE", "120252391189590520": "AN121 · Arte Autoconf Pay", "120252391189630520": "AN121 · Arte Autoconf Pay"};
-  const CAMP=[["Artes", "Gerente Concessionária", "120251555600700520", 1, 0, 0, 0, 0], ["Artes", "Gerente Concessionária", "120251555600740520", 2, 0, 1, 399, 0], ["Artes", "Loja de Veículos", "120251555670750520", 5, 1, 0, 0, 0], ["Agente de IA", "Loja de Veículos", "120245827016500520", 14, 0, 0, 0, 0], ["Agente de IA", "Loja de Veículos", "120252665499220520", 15, 1, 0, 0, 0], ["Agente de IA", "Loja de Veículos", "120252866714740520", 4, 0, 0, 0, 0], ["Agente de IA", "Loja de Veículos", "120252866714750520", 3, 0, 0, 0, 0], ["Agente de IA", "Vendedor de Carros", "120251301126980520", 15, 1, 0, 0, 0], ["Agente de IA", "Vendedor de Carros", "120252665411990520", 3, 0, 0, 0, 0], ["Agente de IA", "Vendedor de Carros", "120252866679370520", 2, 0, 0, 0, 0], ["Simulador", "Loja de Veículos", "120245838453960520", 25, 4, 0, 0, 0], ["Simulador", "Loja de Veículos", "120246985692840520", 216, 22, 8, 5790, 499], ["Simulador", "Vendedor de Automóveis", "120245838453940520", 11, 0, 0, 0, 0], ["Simulador", "Vendedor de Automóveis", "120246985483870520", 5, 3, 0, 0, 0], ["Autoconf Pro", "Loja de Veículos", "120251158141390520", 5, 1, 0, 0, 0], ["Autoconf Pro", "Loja de Veículos", "120252718151500520", 1, 0, 0, 0, 0], ["Autoconf Pro", "Vendedor de Automóveis", "120251158141380520", 64, 6, 1, 599, 0], ["Autoconf Pro", "Gerente Concessionária", "120251158093950520", 6, 2, 2, 1297, 0], ["Loja de Motos", "Loja de Motos", "120246985012110520", 8, 1, 0, 0, 0], ["Renave Brasil", "Vendedor de Carros", "120250887426010520", 1, 0, 0, 0, 0], ["Renave Brasil", "Vendedor de Carros", "120252551703520520", 1, 1, 1, 499, 0], ["Renave Brasil", "Gerente Concessionária", "120250887425820520", 29, 6, 0, 0, 0], ["Renave Brasil", "Gerente Concessionária", "120250887425830520", 3, 0, 0, 0, 0], ["Renave Brasil", "Gerente Concessionária", "120252551830750520", 87, 21, 5, 2994, 749], ["Renave Brasil", "Gerente Concessionária", "120252551830760520", 13, 0, 1, 0, 0], ["Autoconf Pay", "Loja de Veículos", "120252391189610520", 4, 1, 0, 0, 0], ["Autoconf Pay", "Loja de Veículos", "120252665528170520", 4, 0, 0, 0, 0], ["Autoconf Pay", "Vendedor de Automóveis", "120252391189630520", 6, 1, 1, 499, 0], ["Autoconf Pay", "Vendedor de Automóveis", "120252665504240520", 1, 0, 0, 0, 0], ["Autoconf Pay", "Gerente Concessionária", "120252391189590520", 1, 0, 0, 0, 0], ["Autoconf Pay", "Gerente Concessionária", "120252665528160520", 5, 0, 0, 0, 0], ["Black Friday 2026", "Engajamento Instagram 365D", "120253095484560520", 4, 2, 1, 849, 0], ["Black Friday 2026", "Formulário aberto 90D", "120253095484610520", 5, 1, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254939407730745", "120254939416360745", 1, 0, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254939414030745", "120254939427590745", 1, 0, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254939414030745", "120254939428370745", 1, 0, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254939414900745", "120254939430620745", 1, 0, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254939414900745", "120254939431390745", 3, 0, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254940322690745", "120254941282230745", 1, 0, 0, 0, 0], ["GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", "120255286292110745", 1, 0, 0, 0, 0], ["GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", "120255286292130745", 1, 2, 0, 0, 0], ["GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", "120255286292150745", 1, 0, 0, 0, 0], ["GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", "120255286292170745", 2, 1, 1, 849, 0], ["[16-10-26] Captação principal", "00_IG_FORMS_PERNSONALIZADO - Vendedor", "120254605129310745", 0, 1, 0, 0, 0], ["Simulador", "Vendedor de Carros", "120246985692600520", 0, 1, 0, 0, 0], ["Loja de Motos", "Loja de Motos", "120246055740260520", 0, 1, 0, 0, 0], ["Webinar e Webinar Renave", "Vendedor de Carros", "120250492159450520", 0, 1, 1, 849, 0], ["Webinar e Webinar Renave", "Vendedor de Carros", "120252428263080520", 0, 1, 1, 849, 0], ["Outras (campanhas antigas)", "GB_COEF · 01_IG_Q_MIX_ENVOLVIMENTO", "120244110346930745", 0, 2, 0, 0, 0], ["Outras (campanhas antigas)", "GB_COEF · 01_IG_Q_MIX_ENVOLVIMENTO", "120244110346790745", 0, 2, 1, 499, 0], ["Outras (campanhas antigas)", "GB_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", "120244067258840745", 0, 1, 1, 499, 0], ["Outras (campanhas antigas)", "MONTRE · RmktVideoView75 [Ad31_Reels]", "120236918442600520", 0, 1, 0, 0, 0], ["Outras (campanhas antigas)", "RB_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", "120240898046890745", 0, 1, 0, 0, 0], ["Artes", "Gerente Concessionária", "120245177291400520", 0, 0, 1, 399, 0], ["Webinar e Webinar Renave", "Vendedor de Carros", "120249094759060520", 0, 0, 1, 1600, 0], ["Outras (campanhas antigas)", "TA_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", "120244607288730745", 0, 0, 1, 499, 0]];
+  const CAMP=[["Artes", "Gerente Concessionária", "120251555600700520", 2, 0, 0, 0, 0], ["Artes", "Gerente Concessionária", "120251555600740520", 2, 0, 1, 399, 0], ["Artes", "Loja de Veículos", "120251555670750520", 5, 1, 0, 0, 0], ["Agente de IA", "Loja de Veículos", "120245827016500520", 18, 0, 0, 0, 0], ["Agente de IA", "Loja de Veículos", "120252665499220520", 17, 1, 0, 0, 0], ["Agente de IA", "Loja de Veículos", "120252866714740520", 4, 0, 0, 0, 0], ["Agente de IA", "Loja de Veículos", "120252866714750520", 3, 0, 0, 0, 0], ["Agente de IA", "Vendedor de Carros", "120251301126980520", 18, 1, 0, 0, 0], ["Agente de IA", "Vendedor de Carros", "120252665411990520", 3, 0, 0, 0, 0], ["Agente de IA", "Vendedor de Carros", "120252866679370520", 2, 0, 0, 0, 0], ["Simulador", "Loja de Veículos", "120245838453960520", 32, 6, 0, 0, 0], ["Simulador", "Loja de Veículos", "120246985692840520", 259, 31, 11, 7887, 1497], ["Simulador", "Vendedor de Automóveis", "120245838453940520", 11, 0, 0, 0, 0], ["Simulador", "Vendedor de Automóveis", "120246985483870520", 6, 3, 0, 0, 0], ["Autoconf Pro", "Loja de Veículos", "120251158141390520", 14, 4, 0, 0, 0], ["Autoconf Pro", "Loja de Veículos", "120252718151500520", 1, 0, 0, 0, 0], ["Autoconf Pro", "Vendedor de Automóveis", "120251158141380520", 69, 9, 2, 999, 0], ["Autoconf Pro", "Vendedor de Automóveis", "120252718151510520", 1, 0, 0, 0, 0], ["Autoconf Pro", "Gerente Concessionária", "120251158093950520", 8, 2, 2, 1297, 0], ["Loja de Motos", "Loja de Motos", "120246985012110520", 8, 1, 0, 0, 0], ["Renave Brasil", "Vendedor de Carros", "120250887426010520", 2, 1, 0, 0, 0], ["Renave Brasil", "Vendedor de Carros", "120252551703520520", 1, 1, 1, 499, 0], ["Renave Brasil", "Gerente Concessionária", "120250887425820520", 32, 6, 0, 0, 0], ["Renave Brasil", "Gerente Concessionária", "120250887425830520", 3, 0, 1, 399, 0], ["Renave Brasil", "Gerente Concessionária", "120252551830750520", 95, 24, 5, 2994, 749], ["Renave Brasil", "Gerente Concessionária", "120252551830760520", 13, 0, 1, 0, 0], ["Autoconf Pay", "Loja de Veículos", "120252391189610520", 4, 1, 0, 0, 0], ["Autoconf Pay", "Loja de Veículos", "120252665528170520", 4, 0, 0, 0, 0], ["Autoconf Pay", "Vendedor de Automóveis", "120252391189630520", 7, 1, 1, 499, 0], ["Autoconf Pay", "Vendedor de Automóveis", "120252665504240520", 1, 0, 0, 0, 0], ["Autoconf Pay", "Gerente Concessionária", "120252391189590520", 1, 0, 0, 0, 0], ["Autoconf Pay", "Gerente Concessionária", "120252665528160520", 9, 0, 0, 0, 0], ["Black Friday 2026", "Engajamento Instagram 365D", "120253095484560520", 4, 3, 2, 1348, 246], ["Black Friday 2026", "Engajamento Instagram 365D", "120253095484580520", 1, 0, 0, 0, 0], ["Black Friday 2026", "Formulário aberto 90D", "120253095484570520", 4, 0, 0, 0, 0], ["Black Friday 2026", "Formulário aberto 90D", "120253095484610520", 5, 3, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254939407730745", "120254939416360745", 2, 0, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254939412950745", "120254939423610745", 1, 0, 0, 0, 0], ["[30-10-26] Captação decisores", "03_BASE QUENTE - Listas, Consignação e DLPL", "120254939427590745", 1, 1, 0, 0, 0], ["[30-10-26] Captação decisores", "03_BASE QUENTE - Listas, Consignação e DLPL", "120254939428370745", 1, 1, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254939414900745", "120254939430620745", 1, 0, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254939414900745", "120254939431390745", 3, 0, 0, 0, 0], ["Campanhas novas (nome não retornado)", "Conjunto 120254940322690745", "120254941282230745", 1, 0, 0, 0, 0], ["GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", "120255286292110745", 2, 0, 0, 0, 0], ["GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", "120255286292130745", 1, 2, 0, 0, 0], ["GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", "120255286292150745", 1, 0, 0, 0, 0], ["GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", "120255286292170745", 2, 1, 1, 849, 0], ["GB_DDU · teste Advantage+", "02_AUTO_F_ADVTG_BELLO", "120255397993730745", 1, 1, 1, 499, 246], ["Campanhas novas (nome não retornado)", "Conjunto 120255363209590745", "120255398559380745", 1, 0, 0, 0, 0], ["GB_DDU · teste LAL clientes", "02_AUTO_F_LAL_1", "120255363209610745", 1, 1, 0, 0, 0], ["GB_DDU · teste LAL clientes", "02_AUTO_F_LAL_2", "120255398559400745", 2, 1, 1, 998, 0], ["[16-10-26] Captação principal", "00_IG_FORMS_PERNSONALIZADO - Vendedor", "120254605129310745", 0, 1, 0, 0, 0], ["Artes", "Gerente Concessionária", "120245177291400520", 0, 2, 2, 898, 0], ["Simulador", "Vendedor de Carros", "120246985692600520", 0, 1, 0, 0, 0], ["Loja de Motos", "Loja de Motos", "120246055740260520", 0, 1, 0, 0, 0], ["Webinar e Webinar Renave", "Vendedor de Carros", "120249094759060520", 0, 1, 1, 1600, 0], ["Webinar e Webinar Renave", "Vendedor de Carros", "120250492159450520", 0, 1, 1, 849, 0], ["Webinar e Webinar Renave", "Vendedor de Carros", "120252428263080520", 0, 1, 1, 849, 0], ["Outras (campanhas antigas)", "GB_COEF · 01_IG_Q_MIX_ENVOLVIMENTO", "120244110346930745", 0, 2, 1, 499, 246], ["Outras (campanhas antigas)", "GB_COEF · 01_IG_Q_MIX_ENVOLVIMENTO", "120244110346790745", 0, 2, 1, 499, 0], ["Outras (campanhas antigas)", "GB_COEF · 01_IG_Q_MIX_ENVOLVIMENTO", "120244110456760745", 0, 1, 0, 0, 0], ["Outras (campanhas antigas)", "GB_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", "120244067258840745", 0, 1, 1, 499, 0], ["Outras (campanhas antigas)", "MONTRE · RmktVideoView75 [Ad31_Reels]", "120236918442600520", 0, 1, 0, 0, 0], ["Outras (campanhas antigas)", "RB_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", "120240898046890745", 0, 1, 0, 0, 0], ["Webinar e Webinar Renave", "Loja de Veículos", "120251784374590520", 0, 0, 1, 468, 0], ["Webinar e Webinar Renave", "Vendedor de Automóveis", "120252428022870520", 0, 0, 1, 468, 0], ["Outras (campanhas antigas)", "TA_ROTA · 00-IG-Q-MIX-ENVOLVIMENTO", "120244607288730745", 0, 0, 1, 499, 0]];
   const tree={};
   CAMP.forEach(r=>{const c=tree[r[0]]||(tree[r[0]]={g:{},t:[0,0,0,0,0]});const g=c.g[r[1]]||(c.g[r[1]]={a:[],t:[0,0,0,0,0]});g.a.push(r);[3,4,5,6,7].forEach((k,i)=>{c.t[i]+=r[k];g.t[i]+=r[k];});});
   let mode='grp';const open=new Set();
