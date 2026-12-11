@@ -197,8 +197,8 @@ const FILA=[ // SDR, 1º a 4º dia, 5º dia, agendado (posição de 11/12)
 const P={
  dez:{title:'Dezembro · 01 a 10/12',cmp:'comparado com 01 a 10/11 (mesmos 10 dias)',cl:'01–10/11',day:10,days:31,partial:true,mi:11,
   leads:[355,361],mql:[259,257],ag:[70,89],reun:[56,77],vin:[8,24],vtot:[16,28],mrr:[7787,18528],setup:[1499,2497],
-  invM:[8560,7783],invG:[1611,null],
-  cac:[1271,358],roas:[6.4,16.6],cacL:'nov cheio',
+  invM:[8560,7783],invG:[520,null],
+  cac:[1135,358],roas:[7.2,16.6],cacL:'nov cheio',
   ch:{leads:[[261,274],[8,11],[19,32],[17,20],[43,11],[5,5],[2,8]],reun:[[26,47],[2,7],[4,10],[7,8],[16,3],[1,2],[0,0]],
       v:[[3,10],[0,4],[0,7],[2,0],[3,2],[0,1],[0,0]],mrr:[[3794,6138],[0,5696],[0,4896],[2196,0],[1797,1199],[0,599],[0,0]]},
   daily:[[31,34,34,33,30,47,39,33,38,36],[38,42,47,35,39,17,37,27,34,45]],
@@ -210,7 +210,7 @@ const P={
   alerts:[['crit','Reuniões fora do ritmo','56 em 10 dias projeta 174 de 300 no mês (58%).'],
           ['crit','Vendas abaixo do ritmo','16 contratos projetam 50 de 100. Inbound: 8 contra 24. Conferir lançamentos.'],
           ['good','MQLs no ritmo','259 projetam 803 de 800. A safra ainda vai amadurecer.']],
-  meth:['Investimento Meta lançado até 10/12 (planilha e Meta Ads batem). Google até 10/12 a confirmar; o Google de 01–10/11 não existe por dia na planilha, por isso o CAC e o ROAS comparam com novembro cheio.',
+  meth:['Investimento Meta lançado até 10/12 (planilha e Meta Ads batem). Google: a planilha traz R$ 1.611 para dezembro inteiro (até 31/12); o dash usa a parte proporcional a 10 de 31 dias, R$ 520 (estimativa). O Google de 01–10/11 não existe por dia, por isso o CAC e o ROAS comparam com novembro cheio.',
         'CAC e ROAS de 10 dias ficam distorcidos: o investimento entra todo dia, e a venda leva semanas para fechar.']},
  nov:{title:'Novembro fechado',cmp:'comparado com outubro',cl:'Outubro',day:30,days:30,partial:false,mi:10,
   leads:[1031,1073],mql:[720,704],ag:[250,304],reun:[214,242],vin:[78,78],vtot:[114,119],mrr:[55369,62889],setup:[2743,12467],
@@ -375,7 +375,7 @@ function render(){
     ${row('Investimento',inv[0],inv[1],v=>brl(v),null)}${row('Leads (HubSpot)',lead[0],lead[1],nf,true)}${row('CPL',cpl[0],cpl[1],v=>brl(v,2),false)}${row('Vendas inbound',ven[0],ven[1],nf,true)}${row('Custo por venda',cpv[0],cpv[1],v=>brl(v),false)}${row('MRR inbound',mrr[0],mrr[1],v=>brl(v),true)}</tbody></table></div></div>`};
   document.getElementById('media').innerHTML=
     mcard('Meta Ads','var(--c1)',p.invM,C.leads[0],C.v[0],C.mrr[0],p.partial?'Investimento lançado até 10/12 · em cinza, 01–10/11':'Mês completo · em cinza, outubro')+
-    mcard('Google Ads','var(--c2)',p.invG,C.leads[1],C.v[1],C.mrr[1],p.partial?'Investimento até 10/12 (a confirmar) · sem dado diário de 01–10/11':'Mês completo · em cinza, outubro');
+    mcard('Google Ads','var(--c2)',p.invG,C.leads[1],C.v[1],C.mrr[1],p.partial?'Estimativa: R$ 1.611 do mês × 10/31 · sem dado diário de 01–10/11':'Mês completo · em cinza, outubro');
   // campanhas
   const avg=p.camp.reduce((a,r)=>a+r[1],0)/p.camp.reduce((a,r)=>a+r[2],0);
   document.getElementById('camp').innerHTML=`<div class="note" style="margin-bottom:8px">CPL médio da conta no período: <b style="color:var(--t1)">${brl(avg,2)}</b></div>`+
